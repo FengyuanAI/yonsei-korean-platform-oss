@@ -23,7 +23,11 @@ A self-study Korean learning tool for Chinese speakers, organized by *Yonsei Kor
 - **오늘의 계획**(今日计划): 현재 권에서 새 단어를 하루 10개(기본값)씩 배정합니다. FSRS 알고리즘으로 복습 일정을 정하고 틀린 문제를 먼저 복습합니다. 단어 시험, 받아쓰기, 외워 쓰기 기록은 따로 저장됩니다.
 - **한글 손글씨 입력**: 외워 쓰기, 받아쓰기, 숫자 입력 문제에서 손글씨로 답할 수 있습니다. 인식은 기기 안에서만 이루어집니다.
 
-### 설치와 실행
+### 바로 사용하기 (설치 불필요)
+
+[Releases](https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/latest)에서 `korean-study-room-desktop-*.zip`을 내려받아 압축을 푼 뒤 `index.html`을 더블클릭하면 바로 학습할 수 있습니다. 옆의 `handwriting` 폴더와 `CREDITS.txt`를 함께 두세요.
+
+### 소스에서 실행하기
 
 [Node.js](https://nodejs.org/) 24 이상과 npm이 필요합니다. 처음 설치할 때만 인터넷 연결이 필요합니다.
 
@@ -73,7 +77,11 @@ npm run build
 - **今日计划**：从当前册安排新词，默认每天 10 个，使用 FSRS 算法安排复习，优先复习错题。单词测验、听写、默写分开记录。
 - **韩语手写输入**：默写、听写和数词输入题可以用手写作答，识别完全在本机完成。
 
-### 安装与运行
+### 直接下载使用（免安装）
+
+在 [Releases](https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/latest) 下载 `korean-study-room-desktop-*.zip`，解压后双击 `index.html` 即可直接学习。请保留旁边的 `handwriting` 文件夹和 `CREDITS.txt`。
+
+### 从源码运行
 
 需要 [Node.js](https://nodejs.org/) 24 及以上版本和 npm。只有首次安装依赖时需要联网。
 
@@ -125,7 +133,11 @@ npm run build
 - **Daily plan** (今日计划): Introduces new words from the current book (10 per day by default), schedules reviews with FSRS, and prioritizes mistakes. Quizzes, dictation, and recall-writing are tracked separately.
 - **Korean handwriting input**: Answer recall, dictation, and number questions by hand. Recognition runs entirely on your device.
 
-### Install & run
+### Quick start (no installation)
+
+Download `korean-study-room-desktop-*.zip` from [Releases](https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/latest), unzip it, and double-click `index.html` to start learning. Keep the `handwriting` folder and `CREDITS.txt` next to it.
+
+### Run from source
 
 Requires [Node.js](https://nodejs.org/) 24+ and npm. An internet connection is only needed for the first install.
 
