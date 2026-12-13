@@ -1,0 +1,78 @@
+{
+  "basics1to10": [
+    { "value": 1, "sino": "일", "native": "하나", "determiner": "한", "changed": true },
+    { "value": 2, "sino": "이", "native": "둘", "determiner": "두", "changed": true },
+    { "value": 3, "sino": "삼", "native": "셋", "determiner": "세", "changed": true },
+    { "value": 4, "sino": "사", "native": "넷", "determiner": "네", "changed": true },
+    { "value": 5, "sino": "오", "native": "다섯", "determiner": "다섯", "changed": false },
+    { "value": 6, "sino": "육", "native": "여섯", "determiner": "여섯", "changed": false },
+    { "value": 7, "sino": "칠", "native": "일곱", "determiner": "일곱", "changed": false },
+    { "value": 8, "sino": "팔", "native": "여덟", "determiner": "여덟", "changed": false },
+    { "value": 9, "sino": "구", "native": "아홉", "determiner": "아홉", "changed": false },
+    { "value": 10, "sino": "십", "native": "열", "determiner": "열", "changed": false }
+  ],
+  "tens10to90": [
+    { "value": 10, "sino": "십", "native": "열", "determiner": "열", "changed": false },
+    { "value": 20, "sino": "이십", "native": "스물", "determiner": "스무", "changed": true },
+    { "value": 30, "sino": "삼십", "native": "서른", "determiner": "서른", "changed": false },
+    { "value": 40, "sino": "사십", "native": "마흔", "determiner": "마흔", "changed": false },
+    { "value": 50, "sino": "오십", "native": "쉰", "determiner": "쉰", "changed": false },
+    { "value": 60, "sino": "육십", "native": "예순", "determiner": "예순", "changed": false },
+    { "value": 70, "sino": "칠십", "native": "일흔", "determiner": "일흔", "changed": false },
+    { "value": 80, "sino": "팔십", "native": "여든", "determiner": "여든", "changed": false },
+    { "value": 90, "sino": "구십", "native": "아흔", "determiner": "아흔", "changed": false }
+  ],
+  "largeUnits": [
+    { "value": 0, "sino": "영 / 공", "note": "数学/温度常用 영，电话/房间号常用 공" },
+    { "value": 100, "sino": "백", "note": "100 起改用汉字数词（不说 일백）" },
+    { "value": 1000, "sino": "천", "note": "千（不说 일천）" },
+    { "value": 10000, "sino": "만", "note": "万（10000 说 만，不说 일만）" }
+  ],
+  "keyRules": [
+    {
+      "id": "num-rule-det",
+      "title": "固有数词接量词的 5 个变形",
+      "detail": "하나 → 한、둘 → 두、셋 → 세、넷 → 네；单独的 20（스물）→ 스무。例如：한 개、두 시、세 살、네 명、스무 살。"
+    },
+    {
+      "id": "num-rule-21",
+      "title": "易错点：21 是 스물한，不是 스무한",
+      "detail": "只有单独的 20 才变为 스무；21–29 保持 스물 开头，如 21 个 = 스물한 개，22 岁 = 스물두 살。"
+    },
+    {
+      "id": "num-rule-time",
+      "title": "说时间：小时用固有，分钟用汉字",
+      "detail": "3 点 20 分 = 세 시 이십 분；7 点半 = 일곱 시 반（或 일곱 시 삼십 분）。"
+    },
+    {
+      "id": "num-rule-month",
+      "title": "月份特例：6 月 = 유월，10 月 = 시월",
+      "detail": "其余月份直接用汉字数词 + 월（일월、이월……），只有 6 月和 10 月省略收音读作 유월、시월。"
+    }
+  ],
+  "counters": {
+    "native": [
+      { "ko": "개", "zh": "个（通用物品）", "example": "사과 세 개" },
+      { "ko": "시", "zh": "点钟（小时）", "example": "지금 두 시예요" },
+      { "ko": "명 / 분", "zh": "名 / 位（人数）", "example": "학생 네 명" },
+      { "ko": "살", "zh": "岁（年龄）", "example": "스무 살" },
+      { "ko": "권", "zh": "本（书）", "example": "책 두 권" },
+      { "ko": "병", "zh": "瓶", "example": "물 한 병" },
+      { "ko": "잔", "zh": "杯", "example": "커피 두 잔" },
+      { "ko": "마리", "zh": "只（动物）", "example": "고양이 한 마리" },
+      { "ko": "장", "zh": "张（纸、票）", "example": "표 두 장" },
+      { "ko": "켤레", "zh": "双（鞋、袜）", "example": "신발 한 켤레" }
+    ],
+    "sino": [
+      { "ko": "분", "zh": "分钟", "example": "이십 분" },
+      { "ko": "원", "zh": "韩元（价格）", "example": "오천 원" },
+      { "ko": "월 / 일", "zh": "月 / 号（日期）", "example": "유월 십오 일" },
+      { "ko": "년", "zh": "年", "example": "이천이십육 년" },
+      { "ko": "층", "zh": "楼层", "example": "삼 층" },
+      { "ko": "번", "zh": "号 / 番", "example": "삼 번 출구" },
+      { "ko": "호선", "zh": "地铁线路", "example": "이 호선" },
+      { "ko": "인분", "zh": "份（点餐）", "example": "불고기 이 인분" }
+    ]
+  },
+  "quickNumbers": [1, 2, 3, 4, 6, 10, 11, 20, 21, 25, 32, 43, 54, 65, 76, 87, 99]
+}

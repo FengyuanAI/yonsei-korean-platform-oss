@@ -1,0 +1,1665 @@
+{
+  "alphabet40": {
+    "consonants": [
+      {
+        "letter": "ㄱ",
+        "name": "기역",
+        "sample": "가",
+        "roman": "g/k",
+        "tip": "词首轻送气近似 k，词中浊化近似 g"
+      },
+      {
+        "letter": "ㄴ",
+        "name": "니은",
+        "sample": "나",
+        "roman": "n",
+        "tip": "舌尖抵上齿龈，鼻音清晰"
+      },
+      {
+        "letter": "ㄷ",
+        "name": "디귿",
+        "sample": "다",
+        "roman": "d/t",
+        "tip": "词首近似轻 t，词中近似 d"
+      },
+      {
+        "letter": "ㄹ",
+        "name": "리을",
+        "sample": "라",
+        "roman": "r/l",
+        "tip": "词首弹舌轻 r，作收音时舌尖抵齿龈发 l"
+      },
+      {
+        "letter": "ㅁ",
+        "name": "미음",
+        "sample": "마",
+        "roman": "m",
+        "tip": "双唇闭合鼻音 m"
+      },
+      {
+        "letter": "ㅂ",
+        "name": "비읍",
+        "sample": "바",
+        "roman": "b/p",
+        "tip": "词首轻 p，词中近似 b"
+      },
+      {
+        "letter": "ㅅ",
+        "name": "시옷",
+        "sample": "사",
+        "roman": "s/sh",
+        "tip": "普通 s，遇 ㅣ/ㅑ/ㅕ/ㅛ/ㅠ 腭化近似 sh"
+      },
+      {
+        "letter": "ㅇ",
+        "name": "이응",
+        "sample": "아",
+        "roman": "-/ng",
+        "tip": "作初声无音，作收音发后鼻音 ng"
+      },
+      {
+        "letter": "ㅈ",
+        "name": "지읒",
+        "sample": "자",
+        "roman": "j/ch",
+        "tip": "词首轻 ch，词中近似 j"
+      },
+      {
+        "letter": "ㅊ",
+        "name": "치읓",
+        "sample": "차",
+        "roman": "ch",
+        "tip": "强送气 ch，气流明显冲出"
+      },
+      {
+        "letter": "ㅋ",
+        "name": "키읔",
+        "sample": "카",
+        "roman": "k",
+        "tip": "强送气 k"
+      },
+      {
+        "letter": "ㅌ",
+        "name": "티읕",
+        "sample": "타",
+        "roman": "t",
+        "tip": "强送气 t"
+      },
+      {
+        "letter": "ㅍ",
+        "name": "피읖",
+        "sample": "파",
+        "roman": "p",
+        "tip": "强送气 p"
+      },
+      {
+        "letter": "ㅎ",
+        "name": "히읗",
+        "sample": "하",
+        "roman": "h",
+        "tip": "声门摩擦 h，词中元音间常弱化脱落"
+      }
+    ],
+    "tenseConsonants": [
+      {
+        "letter": "ㄲ",
+        "name": "쌍기역",
+        "sample": "까",
+        "roman": "kk",
+        "tip": "声门挤紧不送气，音高略高"
+      },
+      {
+        "letter": "ㄸ",
+        "name": "쌍디귿",
+        "sample": "따",
+        "roman": "tt",
+        "tip": "舌尖紧绷爆发，几乎无气流"
+      },
+      {
+        "letter": "ㅃ",
+        "name": "쌍비읍",
+        "sample": "빠",
+        "roman": "pp",
+        "tip": "双唇紧闭爆发，不送气"
+      },
+      {
+        "letter": "ㅆ",
+        "name": "쌍시옷",
+        "sample": "싸",
+        "roman": "ss",
+        "tip": "比 ㅅ 更紧更急促"
+      },
+      {
+        "letter": "ㅉ",
+        "name": "쌍지읒",
+        "sample": "짜",
+        "roman": "jj",
+        "tip": "舌面紧绷不送气"
+      }
+    ],
+    "vowels": [
+      {
+        "letter": "ㅏ",
+        "name": "아",
+        "sample": "아",
+        "roman": "a",
+        "tip": "口自然张大发 a"
+      },
+      {
+        "letter": "ㅑ",
+        "name": "야",
+        "sample": "야",
+        "roman": "ya",
+        "tip": "i 滑向 a"
+      },
+      {
+        "letter": "ㅓ",
+        "name": "어",
+        "sample": "어",
+        "roman": "eo",
+        "tip": "嘴张开不圆唇，类似轻短“哦”"
+      },
+      {
+        "letter": "ㅕ",
+        "name": "여",
+        "sample": "여",
+        "roman": "yeo",
+        "tip": "i 滑向 eo"
+      },
+      {
+        "letter": "ㅗ",
+        "name": "오",
+        "sample": "오",
+        "roman": "o",
+        "tip": "双唇明显拢圆向前凸"
+      },
+      {
+        "letter": "ㅛ",
+        "name": "요",
+        "sample": "요",
+        "roman": "yo",
+        "tip": "i 滑向圆唇 o"
+      },
+      {
+        "letter": "ㅜ",
+        "name": "우",
+        "sample": "우",
+        "roman": "u",
+        "tip": "双唇收圆向前突"
+      },
+      {
+        "letter": "ㅠ",
+        "name": "유",
+        "sample": "유",
+        "roman": "yu",
+        "tip": "i 滑向 u"
+      },
+      {
+        "letter": "ㅡ",
+        "name": "으",
+        "sample": "으",
+        "roman": "eu",
+        "tip": "嘴角向两侧拉开不圆唇"
+      },
+      {
+        "letter": "ㅣ",
+        "name": "이",
+        "sample": "이",
+        "roman": "i",
+        "tip": "嘴角向两边扁平拉开发 i"
+      }
+    ],
+    "compoundVowels": [
+      {
+        "letter": "ㅐ",
+        "name": "애",
+        "sample": "애",
+        "roman": "ae",
+        "tip": "现代口语与 ㅔ 基本同音，嘴略开"
+      },
+      {
+        "letter": "ㅒ",
+        "name": "얘",
+        "sample": "얘",
+        "roman": "yae",
+        "tip": "i 滑向 ae"
+      },
+      {
+        "letter": "ㅔ",
+        "name": "에",
+        "sample": "에",
+        "roman": "e",
+        "tip": "嘴角微展发 e"
+      },
+      {
+        "letter": "ㅖ",
+        "name": "예",
+        "sample": "예",
+        "roman": "ye",
+        "tip": "i 滑向 e"
+      },
+      {
+        "letter": "ㅘ",
+        "name": "와",
+        "sample": "와",
+        "roman": "wa",
+        "tip": "ㅗ 快速滑向 ㅏ"
+      },
+      {
+        "letter": "ㅙ",
+        "name": "왜",
+        "sample": "왜",
+        "roman": "wae",
+        "tip": "ㅗ 快速滑向 ㅐ"
+      },
+      {
+        "letter": "ㅚ",
+        "name": "외",
+        "sample": "외",
+        "roman": "oe/we",
+        "tip": "现代标准口语多读 we"
+      },
+      {
+        "letter": "ㅝ",
+        "name": "워",
+        "sample": "워",
+        "roman": "wo",
+        "tip": "ㅜ 快速滑向 ㅓ"
+      },
+      {
+        "letter": "ㅞ",
+        "name": "웨",
+        "sample": "웨",
+        "roman": "we",
+        "tip": "ㅜ 快速滑向 ㅔ"
+      },
+      {
+        "letter": "ㅟ",
+        "name": "위",
+        "sample": "위",
+        "roman": "wi",
+        "tip": "ㅜ 快速滑向 ㅣ"
+      },
+      {
+        "letter": "ㅢ",
+        "name": "의",
+        "sample": "의",
+        "roman": "ui",
+        "tip": "ㅡ 滑向 ㅣ；非词首常读 ㅣ，助词常读 ㅔ"
+      }
+    ]
+  },
+  "sevenCodas": [
+    {
+      "rep": "ㄱ",
+      "members": [
+        "ㄱ",
+        "ㄲ",
+        "ㅋ"
+      ],
+      "tip": "舌根抵住软腭直接截断气流，不要发出“克”的尾音。",
+      "examples": [
+        {
+          "surface": "국",
+          "pronounced": "국",
+          "zh": "汤"
+        },
+        {
+          "surface": "밖",
+          "pronounced": "박",
+          "zh": "外面"
+        },
+        {
+          "surface": "부엌",
+          "pronounced": "부억",
+          "zh": "厨房"
+        }
+      ]
+    },
+    {
+      "rep": "ㄴ",
+      "members": [
+        "ㄴ"
+      ],
+      "tip": "舌尖抵住上齿龈，气流从鼻腔平稳送出（前鼻音 n）。",
+      "examples": [
+        {
+          "surface": "산",
+          "pronounced": "산",
+          "zh": "山"
+        },
+        {
+          "surface": "문",
+          "pronounced": "문",
+          "zh": "门"
+        },
+        {
+          "surface": "안",
+          "pronounced": "안",
+          "zh": "里面"
+        }
+      ]
+    },
+    {
+      "rep": "ㄷ",
+      "members": [
+        "ㄷ",
+        "ㅅ",
+        "ㅆ",
+        "ㅈ",
+        "ㅊ",
+        "ㅌ",
+        "ㅎ"
+      ],
+      "tip": "成员最多！词末或辅音前舌尖抵住上齿龈闭气停住，全归代表音 ㄷ。",
+      "examples": [
+        {
+          "surface": "곧",
+          "pronounced": "곧",
+          "zh": "马上"
+        },
+        {
+          "surface": "옷",
+          "pronounced": "옫",
+          "zh": "衣服"
+        },
+        {
+          "surface": "꽃",
+          "pronounced": "꼳",
+          "zh": "花"
+        }
+      ]
+    },
+    {
+      "rep": "ㄹ",
+      "members": [
+        "ㄹ"
+      ],
+      "tip": "舌尖轻抵上齿龈两侧漏气，类似英语词尾 dark l（不要卷舌成儿化音）。",
+      "examples": [
+        {
+          "surface": "달",
+          "pronounced": "달",
+          "zh": "月亮"
+        },
+        {
+          "surface": "길",
+          "pronounced": "길",
+          "zh": "路"
+        },
+        {
+          "surface": "물",
+          "pronounced": "물",
+          "zh": "水"
+        }
+      ]
+    },
+    {
+      "rep": "ㅁ",
+      "members": [
+        "ㅁ"
+      ],
+      "tip": "发完元音立刻双唇紧闭，气流走鼻腔（闭口鼻音 m）。",
+      "examples": [
+        {
+          "surface": "밤",
+          "pronounced": "밤",
+          "zh": "夜晚/栗子"
+        },
+        {
+          "surface": "몸",
+          "pronounced": "몸",
+          "zh": "身体"
+        },
+        {
+          "surface": "봄",
+          "pronounced": "봄",
+          "zh": "春天"
+        }
+      ]
+    },
+    {
+      "rep": "ㅂ",
+      "members": [
+        "ㅂ",
+        "ㅍ"
+      ],
+      "tip": "双唇迅速闭合截断气流，不张开爆破（对比 ㅁ：ㅂ 无鼻音）。",
+      "examples": [
+        {
+          "surface": "밥",
+          "pronounced": "밥",
+          "zh": "米饭"
+        },
+        {
+          "surface": "집",
+          "pronounced": "집",
+          "zh": "家"
+        },
+        {
+          "surface": "앞",
+          "pronounced": "압",
+          "zh": "前面"
+        }
+      ]
+    },
+    {
+      "rep": "ㅇ",
+      "members": [
+        "ㅇ"
+      ],
+      "tip": "舌根抬高抵软腭，气流走鼻腔发后鼻音 ng（对比 ㄴ 的前鼻音）。",
+      "examples": [
+        {
+          "surface": "강",
+          "pronounced": "강",
+          "zh": "江"
+        },
+        {
+          "surface": "방",
+          "pronounced": "방",
+          "zh": "房间"
+        },
+        {
+          "surface": "공",
+          "pronounced": "공",
+          "zh": "球"
+        }
+      ]
+    }
+  ],
+  "contrastPairs": [
+    {
+      "id": "cp-coda-1",
+      "group": "coda",
+      "title": "ㄴ / ㄹ / ㅁ / ㅇ 收音四连对比",
+      "note": "听清结尾：ㄴ 前鼻音、ㄹ 舌尖抵齿龈、ㅁ 闭唇鼻音、ㅇ 后鼻音。",
+      "items": [
+        {
+          "ko": "안",
+          "pronounced": "안",
+          "zh": "里面"
+        },
+        {
+          "ko": "알",
+          "pronounced": "알",
+          "zh": "蛋/颗粒"
+        },
+        {
+          "ko": "암",
+          "pronounced": "암",
+          "zh": "岩石/癌"
+        },
+        {
+          "ko": "앙",
+          "pronounced": "앙",
+          "zh": "（拟声）"
+        }
+      ]
+    },
+    {
+      "id": "cp-coda-2",
+      "group": "coda",
+      "title": "ㄱ / ㄷ / ㅂ 三大塞音收音对比",
+      "note": "三个都闭气不爆破，分别靠舌根（ㄱ）、舌尖（ㄷ）、双唇（ㅂ）收尾。",
+      "items": [
+        {
+          "ko": "박",
+          "pronounced": "박",
+          "zh": "葫芦/朴"
+        },
+        {
+          "ko": "받다",
+          "pronounced": "받따",
+          "zh": "收到"
+        },
+        {
+          "ko": "밥",
+          "pronounced": "밥",
+          "zh": "米饭"
+        }
+      ]
+    },
+    {
+      "id": "cp-coda-3",
+      "group": "coda",
+      "title": "산 / 살 / 삼 / 상 高频词听辨",
+      "note": "同声母同元音，只靠收音区分词义。",
+      "items": [
+        {
+          "ko": "산",
+          "pronounced": "산",
+          "zh": "山"
+        },
+        {
+          "ko": "살",
+          "pronounced": "살",
+          "zh": "岁/肉"
+        },
+        {
+          "ko": "삼",
+          "pronounced": "삼",
+          "zh": "三"
+        },
+        {
+          "ko": "상",
+          "pronounced": "상",
+          "zh": "桌子/奖"
+        }
+      ]
+    },
+    {
+      "id": "cp-coda-4",
+      "group": "coda",
+      "title": "국 / 군 / 굴 / 궁 收音听辨",
+      "note": "注意 국（舌根闭气）与 궁（后鼻音）的明显差异。",
+      "items": [
+        {
+          "ko": "국",
+          "pronounced": "국",
+          "zh": "汤"
+        },
+        {
+          "ko": "군",
+          "pronounced": "군",
+          "zh": "郡/军"
+        },
+        {
+          "ko": "굴",
+          "pronounced": "굴",
+          "zh": "牡蛎/洞"
+        },
+        {
+          "ko": "궁",
+          "pronounced": "궁",
+          "zh": "宫殿"
+        }
+      ]
+    },
+    {
+      "id": "cp-liaison-1",
+      "group": "liaison",
+      "title": "代表音 vs 遇元音恢复本音连读",
+      "note": "单读归为代表音 ㄷ/ㄱ/ㅂ，一遇元音助词就暴露真实收音！",
+      "items": [
+        {
+          "ko": "옷",
+          "pronounced": "옫",
+          "zh": "衣服"
+        },
+        {
+          "ko": "옷이",
+          "pronounced": "오시",
+          "zh": "衣服（主语）"
+        },
+        {
+          "ko": "꽃",
+          "pronounced": "꼳",
+          "zh": "花"
+        },
+        {
+          "ko": "꽃을",
+          "pronounced": "꼬츨",
+          "zh": "花（宾语）"
+        }
+      ]
+    },
+    {
+      "id": "cp-liaison-2",
+      "group": "liaison",
+      "title": "双收音与送气收音的连读变化",
+      "note": "词末只剩代表音，遇元音后真实音素移到后一音节。",
+      "items": [
+        {
+          "ko": "밖",
+          "pronounced": "박",
+          "zh": "外面"
+        },
+        {
+          "ko": "밖에",
+          "pronounced": "바께",
+          "zh": "在外面"
+        },
+        {
+          "ko": "앞",
+          "pronounced": "압",
+          "zh": "前面"
+        },
+        {
+          "ko": "앞에",
+          "pronounced": "아페",
+          "zh": "在前面"
+        }
+      ]
+    },
+    {
+      "id": "cp-liaison-3",
+      "group": "liaison",
+      "title": "动词双收音 ㄺ：单读 vs 连音 vs 鼻音化",
+      "note": "同一个 읽- 在不同词尾前有三种读法。",
+      "items": [
+        {
+          "ko": "읽다",
+          "pronounced": "익따",
+          "zh": "读（原形）"
+        },
+        {
+          "ko": "읽어요",
+          "pronounced": "일거요",
+          "zh": "读（现在时）"
+        },
+        {
+          "ko": "읽는",
+          "pronounced": "잉는",
+          "zh": "正在读的"
+        },
+        {
+          "ko": "읽고",
+          "pronounced": "일꼬",
+          "zh": "读并且"
+        }
+      ]
+    },
+    {
+      "id": "cp-stop-1",
+      "group": "stop3way",
+      "title": "ㅂ / ㅃ / ㅍ 三组送气对比",
+      "note": "불 轻柔、뿔 紧绷不送气、풀 强烈送气。",
+      "items": [
+        {
+          "ko": "불",
+          "pronounced": "불",
+          "zh": "火/灯"
+        },
+        {
+          "ko": "뿔",
+          "pronounced": "뿔",
+          "zh": "角"
+        },
+        {
+          "ko": "풀",
+          "pronounced": "풀",
+          "zh": "草/胶水"
+        }
+      ]
+    },
+    {
+      "id": "cp-stop-2",
+      "group": "stop3way",
+      "title": "ㄷ / ㄸ / ㅌ 三组送气对比",
+      "note": "달 松音、딸 紧音无气流、탈 强送气。",
+      "items": [
+        {
+          "ko": "달",
+          "pronounced": "달",
+          "zh": "月亮"
+        },
+        {
+          "ko": "딸",
+          "pronounced": "딸",
+          "zh": "女儿"
+        },
+        {
+          "ko": "탈",
+          "pronounced": "탈",
+          "zh": "面具/毛病"
+        }
+      ]
+    },
+    {
+      "id": "cp-stop-3",
+      "group": "stop3way",
+      "title": "ㅈ / ㅉ / ㅊ 三组送气对比",
+      "note": "三个都是高频基础动词，听首音就能区分意思。",
+      "items": [
+        {
+          "ko": "자다",
+          "pronounced": "자다",
+          "zh": "睡觉"
+        },
+        {
+          "ko": "짜다",
+          "pronounced": "짜다",
+          "zh": "咸/挤"
+        },
+        {
+          "ko": "차다",
+          "pronounced": "차다",
+          "zh": "凉/踢"
+        }
+      ]
+    }
+  ],
+  "quizzes": [
+    {
+      "id": "snd:coda:1",
+      "group": "coda",
+      "audioText": "산",
+      "pronounced": "산",
+      "answer": "산",
+      "answerZh": "山",
+      "options": [
+        {
+          "ko": "산",
+          "zh": "山",
+          "pronounced": "산"
+        },
+        {
+          "ko": "살",
+          "zh": "岁/肉",
+          "pronounced": "살"
+        },
+        {
+          "ko": "삼",
+          "zh": "三",
+          "pronounced": "삼"
+        },
+        {
+          "ko": "상",
+          "zh": "桌子",
+          "pronounced": "상"
+        }
+      ],
+      "explain": "산 以舌尖前鼻音 ㄴ 收尾；살 是 ㄹ，삼 闭唇发 ㅁ，상 是后鼻音 ㅇ。"
+    },
+    {
+      "id": "snd:coda:2",
+      "group": "coda",
+      "audioText": "살",
+      "pronounced": "살",
+      "answer": "살",
+      "answerZh": "岁/肉",
+      "options": [
+        {
+          "ko": "산",
+          "zh": "山",
+          "pronounced": "산"
+        },
+        {
+          "ko": "살",
+          "zh": "岁/肉",
+          "pronounced": "살"
+        },
+        {
+          "ko": "삼",
+          "zh": "三",
+          "pronounced": "삼"
+        },
+        {
+          "ko": "상",
+          "zh": "桌子",
+          "pronounced": "상"
+        }
+      ],
+      "explain": "살 以边音 ㄹ 收尾，舌尖抵住上齿龈不闭气。"
+    },
+    {
+      "id": "snd:coda:3",
+      "group": "coda",
+      "audioText": "삼",
+      "pronounced": "삼",
+      "answer": "삼",
+      "answerZh": "三",
+      "options": [
+        {
+          "ko": "산",
+          "zh": "山",
+          "pronounced": "산"
+        },
+        {
+          "ko": "살",
+          "zh": "岁/肉",
+          "pronounced": "살"
+        },
+        {
+          "ko": "삼",
+          "zh": "三",
+          "pronounced": "삼"
+        },
+        {
+          "ko": "상",
+          "zh": "桌子",
+          "pronounced": "상"
+        }
+      ],
+      "explain": "삼 结尾双唇闭合发鼻音 ㅁ。"
+    },
+    {
+      "id": "snd:coda:4",
+      "group": "coda",
+      "audioText": "상",
+      "pronounced": "상",
+      "answer": "상",
+      "answerZh": "桌子",
+      "options": [
+        {
+          "ko": "산",
+          "zh": "山",
+          "pronounced": "산"
+        },
+        {
+          "ko": "살",
+          "zh": "岁/肉",
+          "pronounced": "살"
+        },
+        {
+          "ko": "삼",
+          "zh": "三",
+          "pronounced": "삼"
+        },
+        {
+          "ko": "상",
+          "zh": "桌子",
+          "pronounced": "상"
+        }
+      ],
+      "explain": "상 结尾舌根抬起发后鼻音 ㅇ(ng)。"
+    },
+    {
+      "id": "snd:coda:5",
+      "group": "coda",
+      "audioText": "밥",
+      "pronounced": "밥",
+      "answer": "밥",
+      "answerZh": "米饭",
+      "options": [
+        {
+          "ko": "밥",
+          "zh": "米饭",
+          "pronounced": "밥"
+        },
+        {
+          "ko": "반",
+          "zh": "一半",
+          "pronounced": "반"
+        },
+        {
+          "ko": "발",
+          "zh": "脚",
+          "pronounced": "발"
+        },
+        {
+          "ko": "방",
+          "zh": "房间",
+          "pronounced": "방"
+        }
+      ],
+      "explain": "밥 以双唇塞音 ㅂ 闭气收尾，无鼻音也无边音。"
+    },
+    {
+      "id": "snd:coda:6",
+      "group": "coda",
+      "audioText": "군",
+      "pronounced": "군",
+      "answer": "군",
+      "answerZh": "郡/军",
+      "options": [
+        {
+          "ko": "국",
+          "zh": "汤",
+          "pronounced": "국"
+        },
+        {
+          "ko": "군",
+          "zh": "郡/军",
+          "pronounced": "군"
+        },
+        {
+          "ko": "굴",
+          "zh": "牡蛎",
+          "pronounced": "굴"
+        },
+        {
+          "ko": "궁",
+          "zh": "宫殿",
+          "pronounced": "궁"
+        }
+      ],
+      "explain": "군 以舌尖前鼻音 ㄴ 收尾，区别于舌根闭气 ㄱ 和后鼻音 ㅇ。"
+    },
+    {
+      "id": "snd:coda:7",
+      "group": "coda",
+      "audioText": "국",
+      "pronounced": "국",
+      "answer": "국",
+      "answerZh": "汤",
+      "options": [
+        {
+          "ko": "국",
+          "zh": "汤",
+          "pronounced": "국"
+        },
+        {
+          "ko": "군",
+          "zh": "郡/军",
+          "pronounced": "군"
+        },
+        {
+          "ko": "굴",
+          "zh": "牡蛎",
+          "pronounced": "굴"
+        },
+        {
+          "ko": "궁",
+          "zh": "宫殿",
+          "pronounced": "궁"
+        }
+      ],
+      "explain": "국 舌根抵软腭截断气流，读代表音 ㄱ。"
+    },
+    {
+      "id": "snd:coda:8",
+      "group": "coda",
+      "audioText": "옷",
+      "pronounced": "옫",
+      "answer": "옷",
+      "answerZh": "衣服",
+      "options": [
+        {
+          "ko": "옷",
+          "zh": "衣服",
+          "pronounced": "옫"
+        },
+        {
+          "ko": "온",
+          "zh": "全/温",
+          "pronounced": "온"
+        },
+        {
+          "ko": "올",
+          "zh": "来(定语)",
+          "pronounced": "올"
+        },
+        {
+          "ko": "옴",
+          "zh": "来(名词)",
+          "pronounced": "옴"
+        }
+      ],
+      "explain": "옷 的收音 ㅅ 归为代表音 ㄷ [옫]，舌尖闭气停住。"
+    },
+    {
+      "id": "snd:coda:9",
+      "group": "coda",
+      "audioText": "밤",
+      "pronounced": "밤",
+      "answer": "밤",
+      "answerZh": "夜晚",
+      "options": [
+        {
+          "ko": "박",
+          "zh": "朴/葫芦",
+          "pronounced": "박"
+        },
+        {
+          "ko": "반",
+          "zh": "班/半",
+          "pronounced": "반"
+        },
+        {
+          "ko": "밤",
+          "zh": "夜晚",
+          "pronounced": "밤"
+        },
+        {
+          "ko": "방",
+          "zh": "房间",
+          "pronounced": "방"
+        }
+      ],
+      "explain": "밤 结尾双唇紧闭带鼻音 ㅁ，与闭气不带鼻音的 밥 不同。"
+    },
+    {
+      "id": "snd:coda:10",
+      "group": "coda",
+      "audioText": "담",
+      "pronounced": "담",
+      "answer": "담",
+      "answerZh": "墙/痰",
+      "options": [
+        {
+          "ko": "달",
+          "zh": "月亮",
+          "pronounced": "달"
+        },
+        {
+          "ko": "담",
+          "zh": "墙/痰",
+          "pronounced": "담"
+        },
+        {
+          "ko": "당",
+          "zh": "糖/党",
+          "pronounced": "당"
+        },
+        {
+          "ko": "닫다",
+          "zh": "关",
+          "pronounced": "닫따"
+        }
+      ],
+      "explain": "담 以闭唇鼻音 ㅁ 收尾。"
+    },
+    {
+      "id": "snd:liaison:1",
+      "group": "liaison",
+      "audioText": "꽃을",
+      "pronounced": "꼬츨",
+      "answer": "꽃을",
+      "answerZh": "花(宾语)",
+      "options": [
+        {
+          "ko": "꽃을",
+          "zh": "花(宾语)",
+          "pronounced": "꼬츨"
+        },
+        {
+          "ko": "꽃은",
+          "zh": "花(话题)",
+          "pronounced": "꼬츤"
+        },
+        {
+          "ko": "꽃이",
+          "zh": "花(主语)",
+          "pronounced": "꼬치"
+        },
+        {
+          "ko": "꽃도",
+          "zh": "花也",
+          "pronounced": "꼳또"
+        }
+      ],
+      "explain": "꽃 遇元音 을 时 ㅊ 连读到后一音节，读作 [꼬츨]。"
+    },
+    {
+      "id": "snd:liaison:2",
+      "group": "liaison",
+      "audioText": "밖에",
+      "pronounced": "바께",
+      "answer": "밖에",
+      "answerZh": "在外面",
+      "options": [
+        {
+          "ko": "밖에",
+          "zh": "在外面",
+          "pronounced": "바께"
+        },
+        {
+          "ko": "바게",
+          "zh": "(干扰)",
+          "pronounced": "바게"
+        },
+        {
+          "ko": "바케",
+          "zh": "(干扰)",
+          "pronounced": "바케"
+        },
+        {
+          "ko": "바네",
+          "zh": "(干扰)",
+          "pronounced": "바네"
+        }
+      ],
+      "explain": "밖 的双收音 ㄲ 遇元音 에 保留紧音连读，读作 [바께]。"
+    },
+    {
+      "id": "snd:liaison:3",
+      "group": "liaison",
+      "audioText": "앞에",
+      "pronounced": "아페",
+      "answer": "앞에",
+      "answerZh": "在前面",
+      "options": [
+        {
+          "ko": "앞에",
+          "zh": "在前面",
+          "pronounced": "아페"
+        },
+        {
+          "ko": "아베",
+          "zh": "(干扰)",
+          "pronounced": "아베"
+        },
+        {
+          "ko": "아빼",
+          "zh": "(干扰)",
+          "pronounced": "아빼"
+        },
+        {
+          "ko": "아메",
+          "zh": "(干扰)",
+          "pronounced": "아메"
+        }
+      ],
+      "explain": "앞 的收音 ㅍ 遇元音 에 恢复送气本音连读，读作 [아페]。"
+    },
+    {
+      "id": "snd:liaison:4",
+      "group": "liaison",
+      "audioText": "읽어요",
+      "pronounced": "일거요",
+      "answer": "읽어요",
+      "answerZh": "读(现在时)",
+      "options": [
+        {
+          "ko": "읽어요",
+          "zh": "读(现在时)",
+          "pronounced": "일거요"
+        },
+        {
+          "ko": "읽는",
+          "zh": "读(定语)",
+          "pronounced": "잉는"
+        },
+        {
+          "ko": "읽고",
+          "zh": "读并且",
+          "pronounced": "일꼬"
+        },
+        {
+          "ko": "읽다",
+          "zh": "读(原形)",
+          "pronounced": "익따"
+        }
+      ],
+      "explain": "双收音 ㄺ 遇元音 어 时，保留 ㄹ 并把 ㄱ 连读为 [일거요]。"
+    },
+    {
+      "id": "snd:liaison:5",
+      "group": "liaison",
+      "audioText": "읽는",
+      "pronounced": "잉는",
+      "answer": "읽는",
+      "answerZh": "读(定语)",
+      "options": [
+        {
+          "ko": "읽어요",
+          "zh": "读(现在时)",
+          "pronounced": "일거요"
+        },
+        {
+          "ko": "읽는",
+          "zh": "读(定语)",
+          "pronounced": "잉는"
+        },
+        {
+          "ko": "읽고",
+          "zh": "读并且",
+          "pronounced": "일꼬"
+        },
+        {
+          "ko": "읽다",
+          "zh": "读(原形)",
+          "pronounced": "익따"
+        }
+      ],
+      "explain": "읽는 中 ㄺ 先简化为 ㄱ，再在 ㄴ 前鼻音化为 ㅇ，读作 [잉는]。"
+    },
+    {
+      "id": "snd:liaison:6",
+      "group": "liaison",
+      "audioText": "먹어요",
+      "pronounced": "머거요",
+      "answer": "먹어요",
+      "answerZh": "吃(现在时)",
+      "options": [
+        {
+          "ko": "먹어요",
+          "zh": "吃(现在时)",
+          "pronounced": "머거요"
+        },
+        {
+          "ko": "먹는",
+          "zh": "吃(定语)",
+          "pronounced": "멍는"
+        },
+        {
+          "ko": "먹고",
+          "zh": "吃并且",
+          "pronounced": "먹꼬"
+        },
+        {
+          "ko": "먹다",
+          "zh": "吃(原形)",
+          "pronounced": "먹따"
+        }
+      ],
+      "explain": "먹어요 发生连音，收音 ㄱ 移到 어 前读作 [머거요]。"
+    },
+    {
+      "id": "snd:liaison:7",
+      "group": "liaison",
+      "audioText": "먹는",
+      "pronounced": "멍는",
+      "answer": "먹는",
+      "answerZh": "吃(定语)",
+      "options": [
+        {
+          "ko": "먹어요",
+          "zh": "吃(现在时)",
+          "pronounced": "머거요"
+        },
+        {
+          "ko": "먹는",
+          "zh": "吃(定语)",
+          "pronounced": "멍는"
+        },
+        {
+          "ko": "먹고",
+          "zh": "吃并且",
+          "pronounced": "먹꼬"
+        },
+        {
+          "ko": "먹다",
+          "zh": "吃(原形)",
+          "pronounced": "먹따"
+        }
+      ],
+      "explain": "먹는 中收音 ㄱ 遇鼻音 ㄴ 发生鼻音化，读作 [멍는]。"
+    },
+    {
+      "id": "snd:liaison:8",
+      "group": "liaison",
+      "audioText": "옷이",
+      "pronounced": "오시",
+      "answer": "옷이",
+      "answerZh": "衣服(主语)",
+      "options": [
+        {
+          "ko": "옷이",
+          "zh": "衣服(主语)",
+          "pronounced": "오시"
+        },
+        {
+          "ko": "옷을",
+          "zh": "衣服(宾语)",
+          "pronounced": "오슬"
+        },
+        {
+          "ko": "옷에",
+          "zh": "在衣服上",
+          "pronounced": "오세"
+        },
+        {
+          "ko": "옷도",
+          "zh": "衣服也",
+          "pronounced": "옫또"
+        }
+      ],
+      "explain": "옷 遇 이 时 ㅅ 连读并轻腭化，读作 [오시]。"
+    },
+    {
+      "id": "snd:liaison:9",
+      "group": "liaison",
+      "audioText": "부엌에",
+      "pronounced": "부어케",
+      "answer": "부엌에",
+      "answerZh": "在厨房",
+      "options": [
+        {
+          "ko": "부엌에",
+          "zh": "在厨房",
+          "pronounced": "부어케"
+        },
+        {
+          "ko": "부어게",
+          "zh": "(干扰)",
+          "pronounced": "부어게"
+        },
+        {
+          "ko": "부어께",
+          "zh": "(干扰)",
+          "pronounced": "부어께"
+        },
+        {
+          "ko": "부어네",
+          "zh": "(干扰)",
+          "pronounced": "부어네"
+        }
+      ],
+      "explain": "부엌 遇元音 에 时收音 ㅋ 恢复送气连读，读作 [부어케]。"
+    },
+    {
+      "id": "snd:liaison:10",
+      "group": "liaison",
+      "audioText": "같이",
+      "pronounced": "가치",
+      "answer": "같이",
+      "answerZh": "一起",
+      "options": [
+        {
+          "ko": "같이",
+          "zh": "一起",
+          "pronounced": "가치"
+        },
+        {
+          "ko": "가디",
+          "zh": "(干扰)",
+          "pronounced": "가디"
+        },
+        {
+          "ko": "가시",
+          "zh": "(干扰)",
+          "pronounced": "가시"
+        },
+        {
+          "ko": "가지",
+          "zh": "茄子/去(否)",
+          "pronounced": "가지"
+        }
+      ],
+      "explain": "같이 中收音 ㅌ 遇 이 发生腭化，读作 [가치]。"
+    },
+    {
+      "id": "snd:stop:1",
+      "group": "stop3way",
+      "audioText": "불",
+      "pronounced": "불",
+      "answer": "불",
+      "answerZh": "火/灯",
+      "options": [
+        {
+          "ko": "불",
+          "zh": "火/灯",
+          "pronounced": "불"
+        },
+        {
+          "ko": "뿔",
+          "zh": "角",
+          "pronounced": "뿔"
+        },
+        {
+          "ko": "풀",
+          "zh": "草",
+          "pronounced": "풀"
+        },
+        {
+          "ko": "물",
+          "zh": "水",
+          "pronounced": "물"
+        }
+      ],
+      "explain": "불 是松音 ㅂ，轻柔无强烈气流。"
+    },
+    {
+      "id": "snd:stop:2",
+      "group": "stop3way",
+      "audioText": "뿔",
+      "pronounced": "뿔",
+      "answer": "뿔",
+      "answerZh": "角",
+      "options": [
+        {
+          "ko": "불",
+          "zh": "火/灯",
+          "pronounced": "불"
+        },
+        {
+          "ko": "뿔",
+          "zh": "角",
+          "pronounced": "뿔"
+        },
+        {
+          "ko": "풀",
+          "zh": "草",
+          "pronounced": "풀"
+        },
+        {
+          "ko": "물",
+          "zh": "水",
+          "pronounced": "물"
+        }
+      ],
+      "explain": "뿔 是紧音 ㅃ，双唇紧绷爆发且几乎不送气。"
+    },
+    {
+      "id": "snd:stop:3",
+      "group": "stop3way",
+      "audioText": "풀",
+      "pronounced": "풀",
+      "answer": "풀",
+      "answerZh": "草",
+      "options": [
+        {
+          "ko": "불",
+          "zh": "火/灯",
+          "pronounced": "불"
+        },
+        {
+          "ko": "뿔",
+          "zh": "角",
+          "pronounced": "뿔"
+        },
+        {
+          "ko": "풀",
+          "zh": "草",
+          "pronounced": "풀"
+        },
+        {
+          "ko": "물",
+          "zh": "水",
+          "pronounced": "물"
+        }
+      ],
+      "explain": "풀 是送气音 ㅍ，明显有强气流冲出。"
+    },
+    {
+      "id": "snd:stop:4",
+      "group": "stop3way",
+      "audioText": "딸",
+      "pronounced": "딸",
+      "answer": "딸",
+      "answerZh": "女儿",
+      "options": [
+        {
+          "ko": "달",
+          "zh": "月亮",
+          "pronounced": "달"
+        },
+        {
+          "ko": "딸",
+          "zh": "女儿",
+          "pronounced": "딸"
+        },
+        {
+          "ko": "탈",
+          "zh": "面具",
+          "pronounced": "탈"
+        },
+        {
+          "ko": "날",
+          "zh": "日子",
+          "pronounced": "날"
+        }
+      ],
+      "explain": "딸 以紧音 ㄸ 开头，音高偏高、无送气。"
+    },
+    {
+      "id": "snd:stop:5",
+      "group": "stop3way",
+      "audioText": "탈",
+      "pronounced": "탈",
+      "answer": "탈",
+      "answerZh": "面具",
+      "options": [
+        {
+          "ko": "달",
+          "zh": "月亮",
+          "pronounced": "달"
+        },
+        {
+          "ko": "딸",
+          "zh": "女儿",
+          "pronounced": "딸"
+        },
+        {
+          "ko": "탈",
+          "zh": "面具",
+          "pronounced": "탈"
+        },
+        {
+          "ko": "날",
+          "zh": "日子",
+          "pronounced": "날"
+        }
+      ],
+      "explain": "탈 以强送气音 ㅌ 开头。"
+    },
+    {
+      "id": "snd:stop:6",
+      "group": "stop3way",
+      "audioText": "짜다",
+      "pronounced": "짜다",
+      "answer": "짜다",
+      "answerZh": "咸",
+      "options": [
+        {
+          "ko": "자다",
+          "zh": "睡觉",
+          "pronounced": "자다"
+        },
+        {
+          "ko": "짜다",
+          "zh": "咸",
+          "pronounced": "짜다"
+        },
+        {
+          "ko": "차다",
+          "zh": "凉/踢",
+          "pronounced": "차다"
+        },
+        {
+          "ko": "사다",
+          "zh": "买",
+          "pronounced": "사다"
+        }
+      ],
+      "explain": "짜다 是紧音 ㅉ，比 자다 更紧促，比 차다 少气流。"
+    },
+    {
+      "id": "snd:stop:7",
+      "group": "stop3way",
+      "audioText": "차다",
+      "pronounced": "차다",
+      "answer": "차다",
+      "answerZh": "凉/踢",
+      "options": [
+        {
+          "ko": "자다",
+          "zh": "睡觉",
+          "pronounced": "자다"
+        },
+        {
+          "ko": "짜다",
+          "zh": "咸",
+          "pronounced": "짜다"
+        },
+        {
+          "ko": "차다",
+          "zh": "凉/踢",
+          "pronounced": "차다"
+        },
+        {
+          "ko": "사다",
+          "zh": "买",
+          "pronounced": "사다"
+        }
+      ],
+      "explain": "차다 是送气音 ㅊ，气流强烈。"
+    },
+    {
+      "id": "snd:stop:8",
+      "group": "stop3way",
+      "audioText": "빵",
+      "pronounced": "빵",
+      "answer": "빵",
+      "answerZh": "面包",
+      "options": [
+        {
+          "ko": "방",
+          "zh": "房间",
+          "pronounced": "방"
+        },
+        {
+          "ko": "빵",
+          "zh": "面包",
+          "pronounced": "빵"
+        },
+        {
+          "ko": "팡",
+          "zh": "(拟声)",
+          "pronounced": "팡"
+        },
+        {
+          "ko": "망",
+          "zh": "网",
+          "pronounced": "망"
+        }
+      ],
+      "explain": "빵 是紧音 ㅃ，发音短促紧绷。"
+    },
+    {
+      "id": "snd:stop:9",
+      "group": "stop3way",
+      "audioText": "싸다",
+      "pronounced": "싸다",
+      "answer": "싸다",
+      "answerZh": "便宜",
+      "options": [
+        {
+          "ko": "사다",
+          "zh": "买",
+          "pronounced": "사다"
+        },
+        {
+          "ko": "싸다",
+          "zh": "便宜",
+          "pronounced": "싸다"
+        },
+        {
+          "ko": "자다",
+          "zh": "睡觉",
+          "pronounced": "자다"
+        },
+        {
+          "ko": "타다",
+          "zh": "乘坐",
+          "pronounced": "타다"
+        }
+      ],
+      "explain": "싸다 以紧音 ㅆ 开头，气流更集中紧促。"
+    },
+    {
+      "id": "snd:stop:10",
+      "group": "stop3way",
+      "audioText": "어머니",
+      "pronounced": "어머니",
+      "answer": "어머니",
+      "answerZh": "妈妈",
+      "options": [
+        {
+          "ko": "어머니",
+          "zh": "妈妈",
+          "pronounced": "어머니"
+        },
+        {
+          "ko": "오머니",
+          "zh": "(干扰)",
+          "pronounced": "오머니"
+        },
+        {
+          "ko": "우머니",
+          "zh": "(干扰)",
+          "pronounced": "우머니"
+        },
+        {
+          "ko": "으머니",
+          "zh": "(干扰)",
+          "pronounced": "으머니"
+        }
+      ],
+      "explain": "区分单元音 ㅓ（不圆唇）与 ㅗ（拢圆向前凸）。"
+    }
+  ]
+}

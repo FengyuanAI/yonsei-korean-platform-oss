@@ -1,0 +1,1514 @@
+[
+  {
+    "id": "y4-g01",
+    "book": 4,
+    "lesson": 1,
+    "unit": 1,
+    "title": "-다가 보니 · 持续做后发现新的结果",
+    "pattern": "-다가 보니",
+    "meaningZh": "持续做后发现新的结果",
+    "attachRule": "动词词干 + 다가 보니",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "살다가 보니 이 동네가 좋아졌다.",
+        "zh": "住久了发现喜欢上这片街区。",
+        "audioKey": "gram:y4-g01:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g02",
+    "book": 4,
+    "lesson": 1,
+    "unit": 1,
+    "title": "-긴 하는데 · 承认前项，委婉提出保留",
+    "pattern": "-긴 하는데",
+    "meaningZh": "承认前项，委婉提出保留",
+    "attachRule": "动词或形容词词干 + 긴 하는데",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "편하긴 한데 방이 작아요.",
+        "zh": "方便是方便，就是房间小。",
+        "audioKey": "gram:y4-g02:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g03",
+    "book": 4,
+    "lesson": 1,
+    "unit": 2,
+    "title": "-았/었더라면 · 回想过去，设想另一种选择",
+    "pattern": "-았/었더라면",
+    "meaningZh": "回想过去，设想另一种选择",
+    "attachRule": "动词或形容词词干 + 았/었더라면",
+    "usageNotes": [
+      "词干末元音为 ㅏ、ㅗ 时通常用 았，其他元音用 었。하다 变成 했다。"
+    ],
+    "examples": [
+      {
+        "ko": "미리 알았더라면 준비했을 텐데요.",
+        "zh": "要是早知道就会准备了。",
+        "audioKey": "gram:y4-g03:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g04",
+    "book": 4,
+    "lesson": 1,
+    "unit": 2,
+    "title": "(이)나 다름없다 · 实际上与某人或某物无异",
+    "pattern": "(이)나 다름없다",
+    "meaningZh": "实际上与某人或某物无异",
+    "attachRule": "名词 + (이)나 다름없다",
+    "usageNotes": [
+      "名词有收音时保留 이，无收音时省去 이。"
+    ],
+    "examples": [
+      {
+        "ko": "이웃이 가족이나 다름없어요.",
+        "zh": "邻居跟家人没两样。",
+        "audioKey": "gram:y4-g04:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g05",
+    "book": 4,
+    "lesson": 1,
+    "unit": 3,
+    "title": "-도록 · 目的 · 以实现某个目标为目的",
+    "pattern": "-도록 · 目的",
+    "meaningZh": "以实现某个目标为目的",
+    "attachRule": "动词词干 + 도록 · 目的",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "늦지 않도록 미리 출발해요.",
+        "zh": "为了不迟到，提前出发。",
+        "audioKey": "gram:y4-g05:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g06",
+    "book": 4,
+    "lesson": 1,
+    "unit": 3,
+    "title": "-(ㄴ/는)다고 해서 · 不能仅凭前项推出后项",
+    "pattern": "-(ㄴ/는)다고 해서",
+    "meaningZh": "不能仅凭前项推出后项",
+    "attachRule": "动词词干 + (ㄴ/는)다고 해서",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "돈이 많다고 해서 행복한 건 아니다.",
+        "zh": "有钱不一定幸福。",
+        "audioKey": "gram:y4-g06:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g07",
+    "book": 4,
+    "lesson": 1,
+    "unit": 4,
+    "title": "-(ㄴ/는)다 -(ㄴ/는)다 하는 게 · 一再说要做却拖延了",
+    "pattern": "-(ㄴ/는)다 -(ㄴ/는)다 하는 게",
+    "meaningZh": "一再说要做却拖延了",
+    "attachRule": "动词词干 + (ㄴ/는)다 -(ㄴ/는)다 하는 게",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "연락한다 한다 하는 게 벌써 한 달이 지났네요.",
+        "zh": "一直说要联系，竟已过了一个月。",
+        "audioKey": "gram:y4-g07:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g08",
+    "book": 4,
+    "lesson": 1,
+    "unit": 4,
+    "title": "-아/어 가면서 · 在持续做某事的过程中兼顾另一件事",
+    "pattern": "-아/어 가면서",
+    "meaningZh": "在持续做某事的过程中兼顾另一件事",
+    "attachRule": "动词词干 + 아/어 가면서",
+    "usageNotes": [
+      "词干末元音为 ㅏ、ㅗ 时通常接 아，其他元音接 어。하다 变成 해。"
+    ],
+    "examples": [
+      {
+        "ko": "쉬어 가면서 일하세요.",
+        "zh": "工作时也要注意休息。",
+        "audioKey": "gram:y4-g08:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g09",
+    "book": 4,
+    "lesson": 2,
+    "unit": 1,
+    "title": "-는지 / -(으)ㄴ지 · 不确定前项是否为原因",
+    "pattern": "-는지 / -(으)ㄴ지",
+    "meaningZh": "不确定前项是否为原因",
+    "attachRule": "动词或形容词词干 + 는지 / -(으)ㄴ지",
+    "usageNotes": [
+      "元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后通常接 은。"
+    ],
+    "examples": [
+      {
+        "ko": "낯을 가리는지 말이 없어요.",
+        "zh": "可能是认生，他不说话。",
+        "audioKey": "gram:y4-g09:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g10",
+    "book": 4,
+    "lesson": 2,
+    "unit": 1,
+    "title": "-다가 보면 · 持续做就可能出现某种结果",
+    "pattern": "-다가 보면",
+    "meaningZh": "持续做就可能出现某种结果",
+    "attachRule": "动词词干 + 다가 보면",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "이야기하다가 보면 친해질 거예요.",
+        "zh": "聊着聊着就会熟悉。",
+        "audioKey": "gram:y4-g10:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g11",
+    "book": 4,
+    "lesson": 2,
+    "unit": 2,
+    "title": "-더니 · 对比 · 回忆他人先前表现并对比现在",
+    "pattern": "-더니 · 对比",
+    "meaningZh": "回忆他人先前表现并对比现在",
+    "attachRule": "动词或形容词词干 + 더니 · 对比",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "전에는 조용하더니 요즘은 활발해요.",
+        "zh": "以前安静，最近活泼起来了。",
+        "audioKey": "gram:y4-g11:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g12",
+    "book": 4,
+    "lesson": 2,
+    "unit": 2,
+    "title": "-(으)면 뭘 해요? · 反问有何用，强调仍有不足",
+    "pattern": "-(으)면 뭘 해요?",
+    "meaningZh": "反问有何用，强调仍有不足",
+    "attachRule": "动词或形容词词干 + (으)면 뭘 해요?",
+    "usageNotes": [
+      "一般在元音或 ㄹ 收音后省略 으，其他收音后保留 으。"
+    ],
+    "examples": [
+      {
+        "ko": "계획만 세우면 뭘 해요?",
+        "zh": "光做计划有什么用？",
+        "audioKey": "gram:y4-g12:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g13",
+    "book": 4,
+    "lesson": 2,
+    "unit": 3,
+    "title": "-(으)ㄹ 게 아니라 · 与其那样，不如改变做法",
+    "pattern": "-(으)ㄹ 게 아니라",
+    "meaningZh": "与其那样，不如改变做法",
+    "attachRule": "动词词干 + (으)ㄹ 게 아니라",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "성격 탓만 할 게 아니라 노력해 보자.",
+        "zh": "别只怪性格，努力试试吧。",
+        "audioKey": "gram:y4-g13:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g14",
+    "book": 4,
+    "lesson": 2,
+    "unit": 3,
+    "title": "-았다/었다 하면 · 只要某事发生，每次都会……",
+    "pattern": "-았다/었다 하면",
+    "meaningZh": "只要某事发生，每次都会……",
+    "attachRule": "动词词干 + 았다/었다 하면",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "일을 시작했다 하면 밤을 새워요.",
+        "zh": "一开始工作就熬夜。",
+        "audioKey": "gram:y4-g14:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g15",
+    "book": 4,
+    "lesson": 2,
+    "unit": 4,
+    "title": "-(으)ㄹ 뻔하다 · 险些发生，最终没有",
+    "pattern": "-(으)ㄹ 뻔하다",
+    "meaningZh": "险些发生，最终没有",
+    "attachRule": "动词词干 + (으)ㄹ 뻔하다",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "계단에서 넘어질 뻔했어요.",
+        "zh": "在楼梯上差点摔倒。",
+        "audioKey": "gram:y4-g15:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g16",
+    "book": 4,
+    "lesson": 2,
+    "unit": 4,
+    "title": "-(ㄴ/는)다기에 / -다기에 · 因为听说而采取行动",
+    "pattern": "-(ㄴ/는)다기에 / -다기에",
+    "meaningZh": "因为听说而采取行动",
+    "attachRule": "动词用 -ㄴ/는다기에，形容词用 -다기에。后接听到消息后采取的行动。",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "친구가 아프다기에 찾아갔어요.",
+        "zh": "听说朋友病了就去探望。",
+        "audioKey": "gram:y4-g16:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g17",
+    "book": 4,
+    "lesson": 3,
+    "unit": 1,
+    "title": "-기에는 · 以做某事为标准来评价",
+    "pattern": "-기에는",
+    "meaningZh": "以做某事为标准来评价",
+    "attachRule": "动词词干 + 기에는",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "혼자 쓰기에는 너무 커요.",
+        "zh": "一个人用太大了。",
+        "audioKey": "gram:y4-g17:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g18",
+    "book": 4,
+    "lesson": 3,
+    "unit": 1,
+    "title": "-고 보니 · 做完才意识到",
+    "pattern": "-고 보니",
+    "meaningZh": "做完才意识到",
+    "attachRule": "动词词干 + 고 보니",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "사고 보니 흠이 있었어요.",
+        "zh": "买完才发现有瑕疵。",
+        "audioKey": "gram:y4-g18:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g19",
+    "book": 4,
+    "lesson": 3,
+    "unit": 2,
+    "title": "-아/어서야 어디 -겠어요? · 条件这么差，怎么可能做到",
+    "pattern": "-아/어서야 어디 -겠어요?",
+    "meaningZh": "条件这么差，怎么可能做到",
+    "attachRule": "词干 + 아/어서야 어디 + 词干 + 겠어요。后半句用反问表达做不到。",
+    "usageNotes": [
+      "词干末元音为 ㅏ、ㅗ 时通常接 아，其他元音接 어。하다 变成 해。"
+    ],
+    "examples": [
+      {
+        "ko": "이렇게 시끄러워서야 어디 자겠어요?",
+        "zh": "这么吵怎么睡得着？",
+        "audioKey": "gram:y4-g19:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g20",
+    "book": 4,
+    "lesson": 3,
+    "unit": 2,
+    "title": "-(ㄴ/는)다고 해도 · 即便假设前项为真",
+    "pattern": "-(ㄴ/는)다고 해도",
+    "meaningZh": "即便假设前项为真",
+    "attachRule": "动词词干 + (ㄴ/는)다고 해도",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "다시 고친다고 해도 오래 못 써요.",
+        "zh": "即使再修也用不了多久。",
+        "audioKey": "gram:y4-g20:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g21",
+    "book": 4,
+    "lesson": 3,
+    "unit": 3,
+    "title": "-았/었더니 · 自己做了前项，随后发现结果",
+    "pattern": "-았/었더니",
+    "meaningZh": "自己做了前项，随后发现结果",
+    "attachRule": "动词词干 + 았/었더니",
+    "usageNotes": [
+      "词干末元音为 ㅏ、ㅗ 时通常用 았，其他元音用 었。하다 变成 했다。"
+    ],
+    "examples": [
+      {
+        "ko": "문을 닫았더니 조용해졌어요.",
+        "zh": "关上门就安静了。",
+        "audioKey": "gram:y4-g21:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g22",
+    "book": 4,
+    "lesson": 3,
+    "unit": 3,
+    "title": "-(으)ㄹ 수가 있어야지요 · 用反问强调实在无法做到",
+    "pattern": "-(으)ㄹ 수가 있어야지요",
+    "meaningZh": "用反问强调实在无法做到",
+    "attachRule": "动词词干 + (으)ㄹ 수가 있어야지요",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "시끄러워서 잘 수가 있어야지요.",
+        "zh": "吵得根本睡不着。",
+        "audioKey": "gram:y4-g22:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g23",
+    "book": 4,
+    "lesson": 3,
+    "unit": 4,
+    "title": "-아/어야지 그렇지 않으면 · 要求采取行动并指出否则的后果",
+    "pattern": "-아/어야지 그렇지 않으면",
+    "meaningZh": "要求采取行动并指出否则的后果",
+    "attachRule": "动词词干 + 아/어야지，接 그렇지 않으면 引出另一种结果。",
+    "usageNotes": [
+      "词干末元音为 ㅏ、ㅗ 时通常接 아，其他元音接 어。하다 变成 해。"
+    ],
+    "examples": [
+      {
+        "ko": "지금 알려야지 그렇지 않으면 늦어요.",
+        "zh": "得现在告知，否则就晚了。",
+        "audioKey": "gram:y4-g23:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g24",
+    "book": 4,
+    "lesson": 3,
+    "unit": 4,
+    "title": "-았/었으면 -고 얼마나 좋겠어요? · 感叹愿望实现会有多好",
+    "pattern": "-았/었으면 -고 얼마나 좋겠어요?",
+    "meaningZh": "感叹愿望实现会有多好",
+    "attachRule": "词干 + 았/었으면，接好处 + 고 얼마나 좋겠어요。",
+    "usageNotes": [
+      "词干末元音为 ㅏ、ㅗ 时通常用 았，其他元音用 었。하다 变成 했다。"
+    ],
+    "examples": [
+      {
+        "ko": "집이 가까웠으면 시간도 아끼고 얼마나 좋겠어요?",
+        "zh": "家要是近点还能省时间，多好啊。",
+        "audioKey": "gram:y4-g24:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g25",
+    "book": 4,
+    "lesson": 4,
+    "unit": 1,
+    "title": "-(으)ㄹ 겸 · 顺便兼顾几个目的",
+    "pattern": "-(으)ㄹ 겸",
+    "meaningZh": "顺便兼顾几个目的",
+    "attachRule": "动词词干 + (으)ㄹ 겸",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "쉴 겸 바람도 쐴 겸 나왔어요.",
+        "zh": "出来休息一下，也透透气。",
+        "audioKey": "gram:y4-g25:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g26",
+    "book": 4,
+    "lesson": 4,
+    "unit": 1,
+    "title": "-(ㄴ/는)다던데 · 引出听来的消息，期待回应",
+    "pattern": "-(ㄴ/는)다던데",
+    "meaningZh": "引出听来的消息，期待回应",
+    "attachRule": "动词词干 + (ㄴ/는)다던데",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "축제가 열린다던데 같이 갈까요?",
+        "zh": "听说要办庆典，一起去吗？",
+        "audioKey": "gram:y4-g26:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g27",
+    "book": 4,
+    "lesson": 4,
+    "unit": 2,
+    "title": "-는걸요 · 提出新情况，委婉表示不同看法",
+    "pattern": "-는걸요",
+    "meaningZh": "提出新情况，委婉表示不同看法",
+    "attachRule": "动词词干 + 는걸요",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "저도 매운 음식을 잘 먹는걸요.",
+        "zh": "我也很能吃辣呢。",
+        "audioKey": "gram:y4-g27:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g28",
+    "book": 4,
+    "lesson": 4,
+    "unit": 2,
+    "title": "에 비하면 · 以某对象为参照进行比较",
+    "pattern": "에 비하면",
+    "meaningZh": "以某对象为参照进行比较",
+    "attachRule": "名词 + 에 비하면",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "예전에 비하면 많이 달라졌어요.",
+        "zh": "和过去比变化很大。",
+        "audioKey": "gram:y4-g28:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g29",
+    "book": 4,
+    "lesson": 4,
+    "unit": 3,
+    "title": "-(ㄴ/는)다고들 하다 / -다고들 하다 · 转述众人普遍的说法",
+    "pattern": "-(ㄴ/는)다고들 하다 / -다고들 하다",
+    "meaningZh": "转述众人普遍的说法",
+    "attachRule": "动词用 -ㄴ/는다고들 하다，形容词用 -다고들 하다。들 突出多个人都这么说。",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "여기 경치가 좋다고들 해요.",
+        "zh": "大家都说这里风景好。",
+        "audioKey": "gram:y4-g29:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g30",
+    "book": 4,
+    "lesson": 4,
+    "unit": 3,
+    "title": "-건 -건 · 不论是哪种情况都一样",
+    "pattern": "-건 -건",
+    "meaningZh": "不论是哪种情况都一样",
+    "attachRule": "动词或形容词词干 + 건 -건",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "비가 오건 눈이 오건 갈 거예요.",
+        "zh": "不论下雨下雪都会去。",
+        "audioKey": "gram:y4-g30:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g31",
+    "book": 4,
+    "lesson": 4,
+    "unit": 4,
+    "title": "(이)며 · 并列举出多个事物",
+    "pattern": "(이)며",
+    "meaningZh": "并列举出多个事物",
+    "attachRule": "名词 + (이)며",
+    "usageNotes": [
+      "名词有收音时保留 이，无收音时省去 이。"
+    ],
+    "examples": [
+      {
+        "ko": "노래며 춤이며 모두 훌륭해요.",
+        "zh": "歌和舞都很精彩。",
+        "audioKey": "gram:y4-g31:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g32",
+    "book": 4,
+    "lesson": 4,
+    "unit": 4,
+    "title": "여간 -지 않다 · 用否定形式强调非常",
+    "pattern": "여간 -지 않다",
+    "meaningZh": "用否定形式强调非常",
+    "attachRule": "여간 + 动词或形容词词干 + 지 않다。形式是否定，意思是程度很高。",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "표를 구하기가 여간 어렵지 않아요.",
+        "zh": "票可真难买。",
+        "audioKey": "gram:y4-g32:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g33",
+    "book": 4,
+    "lesson": 5,
+    "unit": 1,
+    "title": "만 해도 · 以某个时间点为例回顾变化",
+    "pattern": "만 해도",
+    "meaningZh": "以某个时间点为例回顾变化",
+    "attachRule": "时间名词 + 만 해도",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "어제만 해도 조용했어요.",
+        "zh": "就在昨天还很安静。",
+        "audioKey": "gram:y4-g33:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g34",
+    "book": 4,
+    "lesson": 5,
+    "unit": 1,
+    "title": "-다가는 · 继续这样会带来不良后果",
+    "pattern": "-다가는",
+    "meaningZh": "继续这样会带来不良后果",
+    "attachRule": "动词词干 + 다가는",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "계속 미루다가는 기회를 놓쳐요.",
+        "zh": "再拖就错过机会了。",
+        "audioKey": "gram:y4-g34:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g35",
+    "book": 4,
+    "lesson": 5,
+    "unit": 2,
+    "title": "에 의하면 · 明确消息或数据的来源",
+    "pattern": "에 의하면",
+    "meaningZh": "明确消息或数据的来源",
+    "attachRule": "名词 + 에 의하면",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "조사에 의하면 인구가 줄었어요.",
+        "zh": "根据调查，人口减少了。",
+        "audioKey": "gram:y4-g35:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g36",
+    "book": 4,
+    "lesson": 5,
+    "unit": 2,
+    "title": "-고서는 · 强调做完某事后，常带转折",
+    "pattern": "-고서는",
+    "meaningZh": "强调做完某事后，常带转折",
+    "attachRule": "动词词干 + 고서는",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "약속하고서는 잊어버렸어요.",
+        "zh": "答应过却忘了。",
+        "audioKey": "gram:y4-g36:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g37",
+    "book": 4,
+    "lesson": 5,
+    "unit": 3,
+    "title": "(으)로 인해 · 因某个原因产生影响",
+    "pattern": "(으)로 인해",
+    "meaningZh": "因某个原因产生影响",
+    "attachRule": "名词 + (으)로 인해",
+    "usageNotes": [
+      "名词末尾是元音或 ㄹ 收音时用 로，其他收音后用 으로。"
+    ],
+    "examples": [
+      {
+        "ko": "폭우로 인해 길이 막혔다.",
+        "zh": "因暴雨道路受阻。",
+        "audioKey": "gram:y4-g37:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g38",
+    "book": 4,
+    "lesson": 5,
+    "unit": 3,
+    "title": "에 달려 있다 · 某事取决于某个条件",
+    "pattern": "에 달려 있다",
+    "meaningZh": "某事取决于某个条件",
+    "attachRule": "名词 + 에 달려 있다",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "결과는 노력에 달려 있다.",
+        "zh": "结果取决于努力。",
+        "audioKey": "gram:y4-g38:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g39",
+    "book": 4,
+    "lesson": 5,
+    "unit": 4,
+    "title": "-더니 · 结果 · 回顾观察到的过程和随后的结果",
+    "pattern": "-더니 · 结果",
+    "meaningZh": "回顾观察到的过程和随后的结果",
+    "attachRule": "动词或形容词词干 + 더니 · 结果",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "비가 오더니 날이 추워졌어요.",
+        "zh": "下过雨后天冷了。",
+        "audioKey": "gram:y4-g39:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g40",
+    "book": 4,
+    "lesson": 5,
+    "unit": 4,
+    "title": "-는 법이다 · 常理或通常会有的现象",
+    "pattern": "-는 법이다",
+    "meaningZh": "常理或通常会有的现象",
+    "attachRule": "动词词干 + 는 법이다",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "사람은 변하는 법이다.",
+        "zh": "人总会变的。",
+        "audioKey": "gram:y4-g40:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g41",
+    "book": 4,
+    "lesson": 6,
+    "unit": 1,
+    "title": "만으로는 · 仅有这些还不够",
+    "pattern": "만으로는",
+    "meaningZh": "仅有这些还不够",
+    "attachRule": "名词 + 만으로는",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "제목만으로는 알 수 없다.",
+        "zh": "只看标题无法知道。",
+        "audioKey": "gram:y4-g41:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g42",
+    "book": 4,
+    "lesson": 6,
+    "unit": 1,
+    "title": "-는 수가 있다 · 提醒有出现某种结果的可能",
+    "pattern": "-는 수가 있다",
+    "meaningZh": "提醒有出现某种结果的可能",
+    "attachRule": "动词词干 + 는 수가 있다",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "서두르면 틀리는 수가 있어요.",
+        "zh": "着急的话有可能出错。",
+        "audioKey": "gram:y4-g42:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g43",
+    "book": 4,
+    "lesson": 6,
+    "unit": 2,
+    "title": "-는 축에 들다 · 属于某一类人或事物",
+    "pattern": "-는 축에 들다",
+    "meaningZh": "属于某一类人或事物",
+    "attachRule": "动词词干 + 는 축에 들다",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "뉴스를 자주 보는 축에 들어요.",
+        "zh": "我算是常看新闻的人。",
+        "audioKey": "gram:y4-g43:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g44",
+    "book": 4,
+    "lesson": 6,
+    "unit": 2,
+    "title": "-든 -든 · 无论选择哪个都一样",
+    "pattern": "-든 -든",
+    "meaningZh": "无论选择哪个都一样",
+    "attachRule": "动词或形容词词干 + 든 -든",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "믿든 안 믿든 사실이에요.",
+        "zh": "信不信都是事实。",
+        "audioKey": "gram:y4-g44:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g45",
+    "book": 4,
+    "lesson": 6,
+    "unit": 3,
+    "title": "마치 -는 것처럼 · 像真的一样，常用于比喻",
+    "pattern": "마치 -는 것처럼",
+    "meaningZh": "像真的一样，常用于比喻",
+    "attachRule": "마치 + 动词词干 + 는 것처럼。比喻已发生的动作可用 -(으)ㄴ 것처럼。",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "마치 옆에서 말하는 것처럼 들려요.",
+        "zh": "听起来好像就在旁边说话。",
+        "audioKey": "gram:y4-g45:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g46",
+    "book": 4,
+    "lesson": 6,
+    "unit": 3,
+    "title": "-(ㄴ/는)다고 · 为引语或转述内容作标记",
+    "pattern": "-(ㄴ/는)다고",
+    "meaningZh": "为引语或转述内容作标记",
+    "attachRule": "动词词干 + (ㄴ/는)다고",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "내일 발표한다고 들었어요.",
+        "zh": "听说会在明天公布。",
+        "audioKey": "gram:y4-g46:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g47",
+    "book": 4,
+    "lesson": 6,
+    "unit": 4,
+    "title": "-는가 하면 · 列举另一种并存的情况",
+    "pattern": "-는가 하면",
+    "meaningZh": "列举另一种并存的情况",
+    "attachRule": "动词词干 + 는가 하면",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "찬성하는 사람이 있는가 하면 반대하는 사람도 있다.",
+        "zh": "有人赞成，也有人反对。",
+        "audioKey": "gram:y4-g47:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g48",
+    "book": 4,
+    "lesson": 6,
+    "unit": 4,
+    "title": "-는 게 틀림없다 · 确信某个判断无误",
+    "pattern": "-는 게 틀림없다",
+    "meaningZh": "确信某个判断无误",
+    "attachRule": "动词词干 + 는 게 틀림없다",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "그가 뭔가를 아는 게 틀림없다.",
+        "zh": "他一定知道些什么。",
+        "audioKey": "gram:y4-g48:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g49",
+    "book": 4,
+    "lesson": 7,
+    "unit": 1,
+    "title": "따라 · 偏偏在某一时间",
+    "pattern": "따라",
+    "meaningZh": "偏偏在某一时间",
+    "attachRule": "时间名词 + 따라",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "오늘따라 길이 막히네.",
+        "zh": "偏偏今天堵车。",
+        "audioKey": "gram:y4-g49:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g50",
+    "book": 4,
+    "lesson": 7,
+    "unit": 1,
+    "title": "-(으)ㄹ걸 그랬다 · 后悔当初没有那样做",
+    "pattern": "-(으)ㄹ걸 그랬다",
+    "meaningZh": "后悔当初没有那样做",
+    "attachRule": "动词词干 + (으)ㄹ걸 그랬다",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "우산을 가져올걸 그랬어요.",
+        "zh": "早知道就带伞了。",
+        "audioKey": "gram:y4-g50:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g51",
+    "book": 4,
+    "lesson": 7,
+    "unit": 2,
+    "title": "-(ㄴ/는)다더라 · 非敬语转述传闻",
+    "pattern": "-(ㄴ/는)다더라",
+    "meaningZh": "非敬语转述传闻",
+    "attachRule": "动词词干 + (ㄴ/는)다더라",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "그 꿈을 꾸면 복이 온다더라.",
+        "zh": "听说做那个梦会有福气。",
+        "audioKey": "gram:y4-g51:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g52",
+    "book": 4,
+    "lesson": 7,
+    "unit": 2,
+    "title": "-네 -네 해도 · 尽管对某事议论纷纷",
+    "pattern": "-네 -네 해도",
+    "meaningZh": "尽管对某事议论纷纷",
+    "attachRule": "动词或形容词词干 + 네 -네 해도",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "비싸네 싸네 해도 결국 다 샀어요.",
+        "zh": "说贵说便宜，最后还是全买了。",
+        "audioKey": "gram:y4-g52:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g53",
+    "book": 4,
+    "lesson": 7,
+    "unit": 3,
+    "title": "-는 김에 · 趁做一件事时顺便做另一件",
+    "pattern": "-는 김에",
+    "meaningZh": "趁做一件事时顺便做另一件",
+    "attachRule": "动词词干 + 는 김에",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "나가는 김에 편지도 부쳐 주세요.",
+        "zh": "趁出门顺便寄封信吧。",
+        "audioKey": "gram:y4-g53:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g54",
+    "book": 4,
+    "lesson": 7,
+    "unit": 3,
+    "title": "설마 -는 건 아니겠지요? · 不愿相信某种猜想，试探确认",
+    "pattern": "설마 -는 건 아니겠지요?",
+    "meaningZh": "不愿相信某种猜想，试探确认",
+    "attachRule": "설마 + 动词词干 + 는 건 아니겠지요，口语还可把 지요 缩成 죠。",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "설마 그 말을 믿는 건 아니겠지요?",
+        "zh": "你不会真信吧？",
+        "audioKey": "gram:y4-g54:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g55",
+    "book": 4,
+    "lesson": 7,
+    "unit": 4,
+    "title": "도 …이지만 · 承认一点，同时强调另一点",
+    "pattern": "도 …이지만",
+    "meaningZh": "承认一点，同时强调另一点",
+    "attachRule": "名词 + 도 …이지만",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "꿈도 꿈이지만 해석이 중요해요.",
+        "zh": "梦固然重要，解梦也重要。",
+        "audioKey": "gram:y4-g55:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g56",
+    "book": 4,
+    "lesson": 7,
+    "unit": 4,
+    "title": "-(ㄴ/는)다면야 · 强调假设条件成立就可以",
+    "pattern": "-(ㄴ/는)다면야",
+    "meaningZh": "强调假设条件成立就可以",
+    "attachRule": "动词词干 + (ㄴ/는)다면야",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "직접 간다면야 도와드리지요.",
+        "zh": "要是亲自去，我当然会帮忙。",
+        "audioKey": "gram:y4-g56:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g57",
+    "book": 4,
+    "lesson": 8,
+    "unit": 1,
+    "title": "-(으)ㄹ 따름이다 · 书面语，唯有这种心情或行为",
+    "pattern": "-(으)ㄹ 따름이다",
+    "meaningZh": "书面语，唯有这种心情或行为",
+    "attachRule": "动词或形容词词干 + (으)ㄹ 따름이다",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "도움에 감사할 따름입니다.",
+        "zh": "对这份帮助我唯有感激。",
+        "audioKey": "gram:y4-g57:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g58",
+    "book": 4,
+    "lesson": 8,
+    "unit": 1,
+    "title": "-(으)니만큼 · 既然如此，就有相应要求",
+    "pattern": "-(으)니만큼",
+    "meaningZh": "既然如此，就有相应要求",
+    "attachRule": "动词或形容词词干 + (으)니만큼",
+    "usageNotes": [
+      "一般在元音或 ㄹ 收音后省略 으，其他收音后保留 으。"
+    ],
+    "examples": [
+      {
+        "ko": "가격이 비싸니만큼 잘 살펴보세요.",
+        "zh": "既然价格高，就仔细看看。",
+        "audioKey": "gram:y4-g58:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g59",
+    "book": 4,
+    "lesson": 8,
+    "unit": 2,
+    "title": "-자면 · 若想实现某个目标",
+    "pattern": "-자면",
+    "meaningZh": "若想实现某个目标",
+    "attachRule": "动词词干 + 자면",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "돈을 모으자면 계획이 필요해요.",
+        "zh": "想攒钱就需要计划。",
+        "audioKey": "gram:y4-g59:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g60",
+    "book": 4,
+    "lesson": 8,
+    "unit": 2,
+    "title": "대로 · 依照某个标准或方式",
+    "pattern": "대로",
+    "meaningZh": "依照某个标准或方式",
+    "attachRule": "名词 + 대로",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "계획대로 저축하고 있어요.",
+        "zh": "正按计划储蓄。",
+        "audioKey": "gram:y4-g60:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g61",
+    "book": 4,
+    "lesson": 8,
+    "unit": 3,
+    "title": "-는 바람에 · 因意外情况造成不良结果",
+    "pattern": "-는 바람에",
+    "meaningZh": "因意外情况造成不良结果",
+    "attachRule": "动词词干 + 는 바람에",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "카드를 잃어버리는 바람에 당황했어요.",
+        "zh": "弄丢了卡，我慌了。",
+        "audioKey": "gram:y4-g61:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g62",
+    "book": 4,
+    "lesson": 8,
+    "unit": 3,
+    "title": "-았/었으면야 · 突出与过去有关的假设",
+    "pattern": "-았/었으면야",
+    "meaningZh": "突出与过去有关的假设",
+    "attachRule": "动词或形容词词干 + 았/었으면야",
+    "usageNotes": [
+      "词干末元音为 ㅏ、ㅗ 时通常用 았，其他元音用 었。하다 变成 했다。"
+    ],
+    "examples": [
+      {
+        "ko": "미리 알았으면야 사지 않았죠.",
+        "zh": "要是早知道就不买了。",
+        "audioKey": "gram:y4-g62:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g63",
+    "book": 4,
+    "lesson": 8,
+    "unit": 4,
+    "title": "-(으)나 마나 · 做与不做结果没有区别",
+    "pattern": "-(으)나 마나",
+    "meaningZh": "做与不做结果没有区别",
+    "attachRule": "动词或形容词词干 + (으)나 마나",
+    "usageNotes": [
+      "一般在元音或 ㄹ 收音后省略 으，其他收音后保留 으。"
+    ],
+    "examples": [
+      {
+        "ko": "물어보나 마나 대답은 같아요.",
+        "zh": "问不问回答都一样。",
+        "audioKey": "gram:y4-g63:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g64",
+    "book": 4,
+    "lesson": 8,
+    "unit": 4,
+    "title": "-게 마련이다 · 按事物规律必然如此",
+    "pattern": "-게 마련이다",
+    "meaningZh": "按事物规律必然如此",
+    "attachRule": "动词词干 + 게 마련이다",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "자주 보면 익숙해지게 마련이다.",
+        "zh": "常看自然会熟悉。",
+        "audioKey": "gram:y4-g64:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g65",
+    "book": 4,
+    "lesson": 9,
+    "unit": 1,
+    "title": "-(으)라고 · 转述祝愿或嘱咐",
+    "pattern": "-(으)라고",
+    "meaningZh": "转述祝愿或嘱咐",
+    "attachRule": "动词词干 + (으)라고",
+    "usageNotes": [
+      "一般在元音或 ㄹ 收音后省略 으，其他收音后保留 으。"
+    ],
+    "examples": [
+      {
+        "ko": "복 많이 받으라고 덕담을 했다.",
+        "zh": "说了祝人多福的吉祥话。",
+        "audioKey": "gram:y4-g65:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g66",
+    "book": 4,
+    "lesson": 9,
+    "unit": 1,
+    "title": "-(ㄴ/는)다든가 · 引用事例，列举可能做法",
+    "pattern": "-(ㄴ/는)다든가",
+    "meaningZh": "引用事例，列举可能做法",
+    "attachRule": "动词词干 + (ㄴ/는)다든가",
+    "usageNotes": [
+      "现在时动词在元音后加 ㄴ，ㄹ 收音先脱落再加 ㄴ，其他收音后接 는。"
+    ],
+    "examples": [
+      {
+        "ko": "떡을 만든다든가 윷놀이를 해요.",
+        "zh": "比如做年糕或玩掷柶游戏。",
+        "audioKey": "gram:y4-g66:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g67",
+    "book": 4,
+    "lesson": 9,
+    "unit": 2,
+    "title": "왜 -지 않겠어요? · 用反问强调肯定",
+    "pattern": "왜 -지 않겠어요?",
+    "meaningZh": "用反问强调肯定",
+    "attachRule": "왜 + 动词或形容词词干 + 지 않겠어요。用反问加强肯定。",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "고향이 왜 그립지 않겠어요?",
+        "zh": "怎么会不想家乡呢？",
+        "audioKey": "gram:y4-g67:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g68",
+    "book": 4,
+    "lesson": 9,
+    "unit": 2,
+    "title": "(으)로 봐서는 · 根据某个迹象作判断",
+    "pattern": "(으)로 봐서는",
+    "meaningZh": "根据某个迹象作判断",
+    "attachRule": "名词 + (으)로 봐서는",
+    "usageNotes": [
+      "名词末尾是元音或 ㄹ 收音时用 로，其他收音后用 으로。"
+    ],
+    "examples": [
+      {
+        "ko": "날씨로 봐서는 축제가 열릴 것 같아요.",
+        "zh": "看天气，庆典应该能举办。",
+        "audioKey": "gram:y4-g68:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g69",
+    "book": 4,
+    "lesson": 9,
+    "unit": 3,
+    "title": "-던가요? · 询问对方回忆中的情况",
+    "pattern": "-던가요?",
+    "meaningZh": "询问对方回忆中的情况",
+    "attachRule": "动词或形容词词干 + 던가요?",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "구경하는 사람이 많던가요?",
+        "zh": "当时围观的人多吗？",
+        "audioKey": "gram:y4-g69:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g70",
+    "book": 4,
+    "lesson": 9,
+    "unit": 3,
+    "title": "-도록 · 程度 · 说明达到的程度或时间界限",
+    "pattern": "-도록 · 程度",
+    "meaningZh": "说明达到的程度或时间界限",
+    "attachRule": "动词词干 + 도록 · 程度",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "밤이 새도록 춤을 췄어요.",
+        "zh": "一直跳舞到天亮。",
+        "audioKey": "gram:y4-g70:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g71",
+    "book": 4,
+    "lesson": 9,
+    "unit": 4,
+    "title": "그러고 보니 · 经提醒后回想起另一件事",
+    "pattern": "그러고 보니",
+    "meaningZh": "经提醒后回想起另一件事",
+    "attachRule": "放在句首承接前面的话，后面说出刚想到的事。",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "그러고 보니 내일이 추석이네요.",
+        "zh": "这么一想，明天就是中秋了。",
+        "audioKey": "gram:y4-g71:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g72",
+    "book": 4,
+    "lesson": 9,
+    "unit": 4,
+    "title": "그렇다고 -(으)ㄹ 수는 없지요 · 即便如此也不能那样做",
+    "pattern": "그렇다고 -(으)ㄹ 수는 없지요",
+    "meaningZh": "即便如此也不能那样做",
+    "attachRule": "그렇다고 + 动词词干 + (으)ㄹ 수는 없지요，用来限制前一句所能推出的结论。",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "그렇다고 약속을 어길 수는 없지요.",
+        "zh": "即便如此也不能违约呀。",
+        "audioKey": "gram:y4-g72:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g73",
+    "book": 4,
+    "lesson": 10,
+    "unit": 1,
+    "title": "-게 · 说明行为要达到的效果",
+    "pattern": "-게",
+    "meaningZh": "说明行为要达到的效果",
+    "attachRule": "动词词干 + 게",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "잊지 않게 메모해 두세요.",
+        "zh": "记下来以免忘记。",
+        "audioKey": "gram:y4-g73:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g74",
+    "book": 4,
+    "lesson": 10,
+    "unit": 1,
+    "title": "-(으)ㄹ까 보다 · 考虑是否采取某个行动",
+    "pattern": "-(으)ㄹ까 보다",
+    "meaningZh": "考虑是否采取某个行动",
+    "attachRule": "动词词干 + (으)ㄹ까 보다",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "잠시 일을 쉴까 봐요.",
+        "zh": "我想暂时放下工作歇一歇。",
+        "audioKey": "gram:y4-g74:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g75",
+    "book": 4,
+    "lesson": 10,
+    "unit": 2,
+    "title": "-는 셈이다 · 换算或推断，相当于……",
+    "pattern": "-는 셈이다",
+    "meaningZh": "换算或推断，相当于……",
+    "attachRule": "动词词干 + 는 셈이다",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "매일 한 시간씩 버는 셈이다.",
+        "zh": "相当于每天赚了一小时。",
+        "audioKey": "gram:y4-g75:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g76",
+    "book": 4,
+    "lesson": 10,
+    "unit": 2,
+    "title": "(이)라야 · 限定为某个资格或条件",
+    "pattern": "(이)라야",
+    "meaningZh": "限定为某个资格或条件",
+    "attachRule": "名词 + (이)라야",
+    "usageNotes": [
+      "名词有收音时保留 이，无收音时省去 이。"
+    ],
+    "examples": [
+      {
+        "ko": "회원이라야 이용할 수 있어요.",
+        "zh": "只有会员才能使用。",
+        "audioKey": "gram:y4-g76:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g77",
+    "book": 4,
+    "lesson": 10,
+    "unit": 3,
+    "title": "(으)로는 · 限定判断的范围或依据",
+    "pattern": "(으)로는",
+    "meaningZh": "限定判断的范围或依据",
+    "attachRule": "名词 + (으)로는",
+    "usageNotes": [
+      "名词末尾是元音或 ㄹ 收音时用 로，其他收音后用 으로。"
+    ],
+    "examples": [
+      {
+        "ko": "제가 알기로는 오늘이 마지막이에요.",
+        "zh": "据我所知今天是最后一天。",
+        "audioKey": "gram:y4-g77:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g78",
+    "book": 4,
+    "lesson": 10,
+    "unit": 3,
+    "title": "-(으)ㄹ 필요가 없다 · 没有必要做某事",
+    "pattern": "-(으)ㄹ 필요가 없다",
+    "meaningZh": "没有必要做某事",
+    "attachRule": "动词词干 + (으)ㄹ 필요가 없다",
+    "usageNotes": [
+      "元音后加收音 ㄹ，已有 ㄹ 时保留，其他收音后通常接 을。"
+    ],
+    "examples": [
+      {
+        "ko": "혼자 걱정할 필요가 없어요.",
+        "zh": "不必一个人担心。",
+        "audioKey": "gram:y4-g78:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g79",
+    "book": 4,
+    "lesson": 10,
+    "unit": 4,
+    "title": "-고자 · 书面语，表达目的或意愿",
+    "pattern": "-고자",
+    "meaningZh": "书面语，表达目的或意愿",
+    "attachRule": "动词词干 + 고자",
+    "usageNotes": [],
+    "examples": [
+      {
+        "ko": "해결책을 찾고자 모였다.",
+        "zh": "为寻找解决办法而聚集。",
+        "audioKey": "gram:y4-g79:1"
+      }
+    ]
+  },
+  {
+    "id": "y4-g80",
+    "book": 4,
+    "lesson": 10,
+    "unit": 4,
+    "title": "-(으)ㅁ에 따라 · 随着一个变化产生另一个变化",
+    "pattern": "-(으)ㅁ에 따라",
+    "meaningZh": "随着一个变化产生另一个变化",
+    "attachRule": "动词词干 + (으)ㅁ에 따라",
+    "usageNotes": [
+      "元音后加 ㅁ，ㄹ 收音与 ㅁ 合成 ㄻ，其他收音后通常接 음。"
+    ],
+    "examples": [
+      {
+        "ko": "인구가 늘어남에 따라 집값도 올랐다.",
+        "zh": "随着人口增加房价也上涨了。",
+        "audioKey": "gram:y4-g80:1"
+      }
+    ]
+  }
+]

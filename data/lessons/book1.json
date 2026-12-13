@@ -1,0 +1,292 @@
+[
+  {
+    "book": 1,
+    "lesson": 1,
+    "titleZh": "问候",
+    "titleKo": "인사",
+    "wordCount": 65,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "你好！",
+        "wordCount": 12
+      },
+      {
+        "unit": 2,
+        "titleZh": "你是哪国人？",
+        "wordCount": 19
+      },
+      {
+        "unit": 3,
+        "titleZh": "我不是公司职员。",
+        "wordCount": 19
+      },
+      {
+        "unit": 4,
+        "titleZh": "认识你很高兴",
+        "wordCount": 15
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 2,
+    "titleZh": "学校与家",
+    "titleKo": "학교와 집",
+    "wordCount": 107,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "这是课本吗？",
+        "wordCount": 35
+      },
+      {
+        "unit": 2,
+        "titleZh": "也有地图吗？",
+        "wordCount": 25
+      },
+      {
+        "unit": 3,
+        "titleZh": "银行在哪里？",
+        "wordCount": 28
+      },
+      {
+        "unit": 4,
+        "titleZh": "你家在哪里？",
+        "wordCount": 19
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 3,
+    "titleZh": "家人与朋友",
+    "titleKo": "가족과 친구",
+    "wordCount": 115,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "我在看家庭照片",
+        "wordCount": 27
+      },
+      {
+        "unit": 2,
+        "titleZh": "你父母在哪里？",
+        "wordCount": 53
+      },
+      {
+        "unit": 3,
+        "titleZh": "空气很好也很安静",
+        "wordCount": 23
+      },
+      {
+        "unit": 4,
+        "titleZh": "在大学学习经济学",
+        "wordCount": 12
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 4,
+    "titleZh": "饮食",
+    "titleKo": "음식",
+    "wordCount": 121,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "我去餐厅",
+        "wordCount": 23
+      },
+      {
+        "unit": 2,
+        "titleZh": "你喜欢什么食物？",
+        "wordCount": 31
+      },
+      {
+        "unit": 3,
+        "titleZh": "我想吃烤肉",
+        "wordCount": 19
+      },
+      {
+        "unit": 4,
+        "titleZh": "请给我们拿一点水",
+        "wordCount": 48
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 5,
+    "titleZh": "日常生活",
+    "titleKo": "하루 생활",
+    "wordCount": 98,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "现在几点？",
+        "wordCount": 30
+      },
+      {
+        "unit": 2,
+        "titleZh": "今天是几月几号？",
+        "wordCount": 29
+      },
+      {
+        "unit": 3,
+        "titleZh": "我七点半起床",
+        "wordCount": 14
+      },
+      {
+        "unit": 4,
+        "titleZh": "你和朋友做了什么？",
+        "wordCount": 25
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 6,
+    "titleZh": "购物",
+    "titleKo": "물건 사기",
+    "wordCount": 111,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "我们去买礼物吧",
+        "wordCount": 22
+      },
+      {
+        "unit": 2,
+        "titleZh": "很好，但是有点贵",
+        "wordCount": 25
+      },
+      {
+        "unit": 3,
+        "titleZh": "多少钱？",
+        "wordCount": 36
+      },
+      {
+        "unit": 4,
+        "titleZh": "请便宜一点吧",
+        "wordCount": 28
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 7,
+    "titleZh": "交通",
+    "titleKo": "교통",
+    "wordCount": 118,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "劳驾，我想问一下路",
+        "wordCount": 31
+      },
+      {
+        "unit": 2,
+        "titleZh": "坐地铁大约需要40分钟",
+        "wordCount": 36
+      },
+      {
+        "unit": 3,
+        "titleZh": "人很多，小心一点",
+        "wordCount": 32
+      },
+      {
+        "unit": 4,
+        "titleZh": "停在水果店前面吧",
+        "wordCount": 19
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 8,
+    "titleZh": "电话",
+    "titleKo": "전화",
+    "wordCount": 78,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "请告诉我你的电话号码",
+        "wordCount": 16
+      },
+      {
+        "unit": 2,
+        "titleZh": "郑敏哲在吗？",
+        "wordCount": 32
+      },
+      {
+        "unit": 3,
+        "titleZh": "如果晚了，我会给你打电话的",
+        "wordCount": 15
+      },
+      {
+        "unit": 4,
+        "titleZh": "请找一下王伟",
+        "wordCount": 15
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 9,
+    "titleZh": "天气和季节",
+    "titleKo": "날씨와 계절",
+    "wordCount": 117,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "我喜欢冬天，因为可以滑雪",
+        "wordCount": 35
+      },
+      {
+        "unit": 2,
+        "titleZh": "有一点阴天",
+        "wordCount": 39
+      },
+      {
+        "unit": 3,
+        "titleZh": "大概会比今天暖和些",
+        "wordCount": 15
+      },
+      {
+        "unit": 4,
+        "titleZh": "人们在那边运动呢",
+        "wordCount": 28
+      }
+    ]
+  },
+  {
+    "book": 1,
+    "lesson": 10,
+    "titleZh": "节假日与假期",
+    "titleKo": "휴일과 방학",
+    "wordCount": 134,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "我打算去雪岳山",
+        "wordCount": 30
+      },
+      {
+        "unit": 2,
+        "titleZh": "有时间的时候我去旅行",
+        "wordCount": 26
+      },
+      {
+        "unit": 3,
+        "titleZh": "我不能经常去电影院",
+        "wordCount": 37
+      },
+      {
+        "unit": 4,
+        "titleZh": "我散了散步，然后就在家休息了",
+        "wordCount": 41
+      }
+    ]
+  }
+]

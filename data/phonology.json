@@ -1,0 +1,543 @@
+[
+  {
+    "id": "1-1",
+    "title": "收音代表音（七种代表音）",
+    "explanation": "词末或辅音前，音节末尾只读 ㄱ、ㄴ、ㄷ、ㄹ、ㅁ、ㅂ、ㅇ。ㄱ、ㄷ、ㅂ 作收音时，闭住气流，别带出元音。 单独读字母名 히읗 [히읃] 时，ㅎ 收在 [ㄷ]。ㅎ 遇到其他音时见第 4 节。",
+    "examples": [
+      {
+        "surface": "무엇",
+        "pronounced": "무얻",
+        "audioKey": "phono:1-1:무엇"
+      },
+      {
+        "surface": "옷",
+        "pronounced": "옫",
+        "audioKey": "phono:1-1:옷"
+      },
+      {
+        "surface": "꽃",
+        "pronounced": "꼳",
+        "audioKey": "phono:1-1:꽃"
+      },
+      {
+        "surface": "밖",
+        "pronounced": "박",
+        "audioKey": "phono:1-1:밖"
+      },
+      {
+        "surface": "솥",
+        "pronounced": "솓",
+        "audioKey": "phono:1-1:솥"
+      },
+      {
+        "surface": "앞",
+        "pronounced": "압",
+        "audioKey": "phono:1-1:앞"
+      },
+      {
+        "surface": "히읗",
+        "pronounced": "히읃",
+        "audioKey": "phono:1-1:히읗"
+      }
+    ]
+  },
+  {
+    "id": "1-2",
+    "title": "双收音简化",
+    "explanation": "双收音在词尾或辅音前通常只读一个音。例如 닭 读 [닥]。动词词干末尾的 ㄺ 在 ㄱ 前保留 ㄹ，如 읽고 [일꼬]。",
+    "examples": [
+      {
+        "surface": "읽다",
+        "pronounced": "익따",
+        "audioKey": "phono:1-2:읽다"
+      },
+      {
+        "surface": "읽고",
+        "pronounced": "일꼬",
+        "audioKey": "phono:1-2:읽고"
+      },
+      {
+        "surface": "닭",
+        "pronounced": "닥",
+        "audioKey": "phono:1-2:닭"
+      },
+      {
+        "surface": "없다",
+        "pronounced": "업따",
+        "audioKey": "phono:1-2:없다"
+      },
+      {
+        "surface": "넋",
+        "pronounced": "넉",
+        "audioKey": "phono:1-2:넋"
+      },
+      {
+        "surface": "앉다",
+        "pronounced": "안따",
+        "audioKey": "phono:1-2:앉다"
+      },
+      {
+        "surface": "삶",
+        "pronounced": "삼",
+        "audioKey": "phono:1-2:삶"
+      },
+      {
+        "surface": "여덟",
+        "pronounced": "여덜",
+        "audioKey": "phono:1-2:여덟"
+      }
+    ]
+  },
+  {
+    "id": "2-1",
+    "title": "连音",
+    "explanation": "后面以元音开头时，单收音按本音移过去。双收音前一个留下，后一个移过去。如果移过去的是双收音里的 ㅅ，读成 ㅆ。",
+    "examples": [
+      {
+        "surface": "먹어요",
+        "pronounced": "머거요",
+        "audioKey": "phono:2-1:먹어요"
+      },
+      {
+        "surface": "읽어요",
+        "pronounced": "일거요",
+        "audioKey": "phono:2-1:읽어요"
+      },
+      {
+        "surface": "독일",
+        "pronounced": "도길",
+        "audioKey": "phono:2-1:독일"
+      },
+      {
+        "surface": "직업",
+        "pronounced": "지겁",
+        "audioKey": "phono:2-1:직업"
+      },
+      {
+        "surface": "옷이",
+        "pronounced": "오시",
+        "audioKey": "phono:2-1:옷이"
+      },
+      {
+        "surface": "꽃을",
+        "pronounced": "꼬츨",
+        "audioKey": "phono:2-1:꽃을"
+      },
+      {
+        "surface": "밭에",
+        "pronounced": "바테",
+        "audioKey": "phono:2-1:밭에"
+      },
+      {
+        "surface": "닭을",
+        "pronounced": "달글",
+        "audioKey": "phono:2-1:닭을"
+      }
+    ]
+  },
+  {
+    "id": "3-1",
+    "title": "腭化（ㄷ/ㅌ + 이 → 지/치）",
+    "explanation": "收音 ㄷ、ㅌ 遇助词或后缀 -이 时，连成 [지、치]。ㄾ 中的 ㅌ 也适用。ㄷ 遇后缀 -히- 时，先合为 [티]，再读成 [치]。",
+    "examples": [
+      {
+        "surface": "같이",
+        "pronounced": "가치",
+        "audioKey": "phono:3-1:같이"
+      },
+      {
+        "surface": "굳이",
+        "pronounced": "구지",
+        "audioKey": "phono:3-1:굳이"
+      },
+      {
+        "surface": "벼훑이",
+        "pronounced": "벼훌치",
+        "audioKey": "phono:3-1:벼훑이"
+      },
+      {
+        "surface": "굳히다",
+        "pronounced": "구치다",
+        "audioKey": "phono:3-1:굳히다"
+      },
+      {
+        "surface": "닫히다",
+        "pronounced": "다치다",
+        "audioKey": "phono:3-1:닫히다"
+      }
+    ]
+  },
+  {
+    "id": "3-2",
+    "title": "鼻音化",
+    "explanation": "ㄴ、ㅁ 前，实际收音 ㄱ → ㅇ、ㄷ → ㄴ、ㅂ → ㅁ。双收音先判断保留哪一个，两个词连读时也可发生。 ㄹ 跟在 ㅁ、ㅇ 后读 ㄴ。跟在 ㄱ、ㅂ 后也读 ㄴ，并触发前一个收音的鼻音化。",
+    "examples": [
+      {
+        "surface": "안녕하십니까",
+        "pronounced": "안녕하심니까",
+        "audioKey": "phono:3-2:안녕하십니까"
+      },
+      {
+        "surface": "먹는",
+        "pronounced": "멍는",
+        "audioKey": "phono:3-2:먹는"
+      },
+      {
+        "surface": "듣는",
+        "pronounced": "든는",
+        "audioKey": "phono:3-2:듣는"
+      },
+      {
+        "surface": "읽는",
+        "pronounced": "잉는",
+        "audioKey": "phono:3-2:읽는"
+      },
+      {
+        "surface": "입는",
+        "pronounced": "임는",
+        "audioKey": "phono:3-2:입는"
+      },
+      {
+        "surface": "국물",
+        "pronounced": "궁물",
+        "audioKey": "phono:3-2:국물"
+      },
+      {
+        "surface": "꽃망울",
+        "pronounced": "꼰망울",
+        "audioKey": "phono:3-2:꽃망울"
+      },
+      {
+        "surface": "앞마당",
+        "pronounced": "암마당",
+        "audioKey": "phono:3-2:앞마당"
+      }
+    ]
+  },
+  {
+    "id": "3-3",
+    "title": "流音化（ㄴ + ㄹ / ㄹ + ㄴ → ㄹㄹ）",
+    "explanation": "ㄴ 和 ㄹ 相邻时通常读成 ㄹㄹ。部分复合词读作 ㄴㄴ，需要单独记忆。",
+    "examples": [
+      {
+        "surface": "설날",
+        "pronounced": "설랄",
+        "audioKey": "phono:3-3:설날"
+      },
+      {
+        "surface": "연락",
+        "pronounced": "열락",
+        "audioKey": "phono:3-3:연락"
+      },
+      {
+        "surface": "신라",
+        "pronounced": "실라",
+        "audioKey": "phono:3-3:신라"
+      },
+      {
+        "surface": "칼날",
+        "pronounced": "칼랄",
+        "audioKey": "phono:3-3:칼날"
+      },
+      {
+        "surface": "핥네",
+        "pronounced": "할레",
+        "audioKey": "phono:3-3:핥네"
+      }
+    ]
+  },
+  {
+    "id": "4-1",
+    "title": "送气化（ㅎ 遇 ㄱ/ㄷ/ㅂ/ㅈ）",
+    "explanation": "ㅎ、ㄶ、ㅀ 后接 ㄱ、ㄷ、ㅈ 时，和后面的音合成 ㅋ、ㅌ、ㅊ。ㄴ 或 ㄹ 留在前一音节。 反过来，ㄱ、ㄷ、ㅂ、ㅈ 等收音遇到后面的 ㅎ，也能合成 ㅋ、ㅌ、ㅍ、ㅊ。双收音里参与合并的音有时是平常会省掉的第二个音。",
+    "examples": [
+      {
+        "surface": "좋다",
+        "pronounced": "조타",
+        "audioKey": "phono:4-1:좋다"
+      },
+      {
+        "surface": "많다",
+        "pronounced": "만타",
+        "audioKey": "phono:4-1:많다"
+      },
+      {
+        "surface": "축하",
+        "pronounced": "추카",
+        "audioKey": "phono:4-1:축하"
+      },
+      {
+        "surface": "놓고",
+        "pronounced": "노코",
+        "audioKey": "phono:4-1:놓고"
+      },
+      {
+        "surface": "싫지",
+        "pronounced": "실치",
+        "audioKey": "phono:4-1:싫지"
+      },
+      {
+        "surface": "먹히다",
+        "pronounced": "머키다",
+        "audioKey": "phono:4-1:먹히다"
+      },
+      {
+        "surface": "맏형",
+        "pronounced": "마텽",
+        "audioKey": "phono:4-1:맏형"
+      },
+      {
+        "surface": "입학",
+        "pronounced": "이팍",
+        "audioKey": "phono:4-1:입학"
+      }
+    ]
+  },
+  {
+    "id": "4-2",
+    "title": "ㅎ 遇 ㅅ 紧音化",
+    "explanation": "收音 ㅎ、ㄶ、ㅀ 后接 ㅅ，ㅎ 不再单独发音，ㅅ 读成紧音 ㅆ。",
+    "examples": [
+      {
+        "surface": "그렇습니까",
+        "pronounced": "그러씀니까",
+        "audioKey": "phono:4-2:그렇습니까"
+      },
+      {
+        "surface": "좋소",
+        "pronounced": "조쏘",
+        "audioKey": "phono:4-2:좋소"
+      },
+      {
+        "surface": "닿소",
+        "pronounced": "다쏘",
+        "audioKey": "phono:4-2:닿소"
+      },
+      {
+        "surface": "많소",
+        "pronounced": "만쏘",
+        "audioKey": "phono:4-2:많소"
+      },
+      {
+        "surface": "싫소",
+        "pronounced": "실쏘",
+        "audioKey": "phono:4-2:싫소"
+      }
+    ]
+  },
+  {
+    "id": "4-3",
+    "title": "ㅎ 脱落",
+    "explanation": "收音 ㅎ、ㄶ、ㅀ 遇到以元音开始的词尾或后缀，ㅎ 脱落，剩下的 ㄴ 或 ㄹ 可连到后面。",
+    "examples": [
+      {
+        "surface": "싫어하다",
+        "pronounced": "시러하다",
+        "audioKey": "phono:4-3:싫어하다"
+      },
+      {
+        "surface": "놓아요",
+        "pronounced": "노아요",
+        "audioKey": "phono:4-3:놓아요"
+      },
+      {
+        "surface": "좋아요",
+        "pronounced": "조아요",
+        "audioKey": "phono:4-3:좋아요"
+      },
+      {
+        "surface": "많아요",
+        "pronounced": "마나요",
+        "audioKey": "phono:4-3:많아요"
+      },
+      {
+        "surface": "놓아",
+        "pronounced": "노아",
+        "audioKey": "phono:4-3:놓아"
+      },
+      {
+        "surface": "많이",
+        "pronounced": "마니",
+        "audioKey": "phono:4-3:많이"
+      },
+      {
+        "surface": "않은",
+        "pronounced": "아는",
+        "audioKey": "phono:4-3:않은"
+      }
+    ]
+  },
+  {
+    "id": "5-1",
+    "title": "紧音化（ㄱ/ㄷ/ㅂ 收音后）",
+    "explanation": "实际收音为 ㄱ、ㄷ、ㅂ 时，后面的五种松音都变紧。",
+    "examples": [
+      {
+        "surface": "학교",
+        "pronounced": "학꾜",
+        "audioKey": "phono:5-1:학교"
+      },
+      {
+        "surface": "학생",
+        "pronounced": "학쌩",
+        "audioKey": "phono:5-1:학생"
+      },
+      {
+        "surface": "반갑다",
+        "pronounced": "반갑따",
+        "audioKey": "phono:5-1:반갑다"
+      },
+      {
+        "surface": "먹다",
+        "pronounced": "먹따",
+        "audioKey": "phono:5-1:먹다"
+      },
+      {
+        "surface": "입다",
+        "pronounced": "입따",
+        "audioKey": "phono:5-1:입다"
+      },
+      {
+        "surface": "듣다",
+        "pronounced": "듣따",
+        "audioKey": "phono:5-1:듣다"
+      },
+      {
+        "surface": "국밥",
+        "pronounced": "국빱",
+        "audioKey": "phono:5-1:국밥"
+      },
+      {
+        "surface": "꽃다발",
+        "pronounced": "꼳따발",
+        "audioKey": "phono:5-1:꽃다발"
+      }
+    ]
+  },
+  {
+    "id": "5-4",
+    "title": "-(으)ㄹ 后紧音化",
+    "explanation": "定语词尾 -(으)ㄹ 与后面的名词连读时，名词开头的 ㄱ、ㄷ、ㅂ、ㅅ、ㅈ 常读成紧音。例：할 수 [할 쑤]。",
+    "examples": [
+      {
+        "surface": "먹을 거예요",
+        "pronounced": "머글 꺼예요",
+        "audioKey": "phono:5-4:먹을 거예요"
+      },
+      {
+        "surface": "읽을 거예요",
+        "pronounced": "일글 꺼예요",
+        "audioKey": "phono:5-4:읽을 거예요"
+      },
+      {
+        "surface": "할 수",
+        "pronounced": "할 쑤",
+        "audioKey": "phono:5-4:할 수"
+      },
+      {
+        "surface": "만날 사람",
+        "pronounced": "만날싸람",
+        "audioKey": "phono:5-4:만날 사람"
+      },
+      {
+        "surface": "할수록",
+        "pronounced": "할쑤록",
+        "audioKey": "phono:5-4:할수록"
+      }
+    ]
+  },
+  {
+    "id": "6-1",
+    "title": "ㄴ 添加",
+    "explanation": "合成词、派生词中，前一部分以辅音结尾，后一部分以 이、야、여、요、유 开头时，常插入 ㄴ，读成 니、냐、녀、뇨、뉴。两个词紧接着读时也可能添加。 前一个收音为 ㄹ 时，新加的 ㄴ 读成 ㄹ。",
+    "examples": [
+      {
+        "surface": "나뭇잎",
+        "pronounced": "나문닙",
+        "audioKey": "phono:6-1:나뭇잎"
+      },
+      {
+        "surface": "한국요리",
+        "pronounced": "한궁뇨리",
+        "audioKey": "phono:6-1:한국요리"
+      },
+      {
+        "surface": "솜이불",
+        "pronounced": "솜니불",
+        "audioKey": "phono:6-1:솜이불"
+      },
+      {
+        "surface": "한여름",
+        "pronounced": "한녀름",
+        "audioKey": "phono:6-1:한여름"
+      },
+      {
+        "surface": "담요",
+        "pronounced": "담뇨",
+        "audioKey": "phono:6-1:담요"
+      },
+      {
+        "surface": "색연필",
+        "pronounced": "생년필",
+        "audioKey": "phono:6-1:색연필"
+      },
+      {
+        "surface": "꽃잎",
+        "pronounced": "꼰닙",
+        "audioKey": "phono:6-1:꽃잎"
+      },
+      {
+        "surface": "물약",
+        "pronounced": "물략",
+        "audioKey": "phono:6-1:물약"
+      }
+    ]
+  },
+  {
+    "id": "7-1",
+    "title": "ㅢ / ㅖ 元音读法",
+    "explanation": "词首 의 通常读 [의]，非首音节的 의 也可读 [이]。带辅音声母的 ㅢ 读 [이]。助词 의 也可读 [에]。예、례 以外的 ㅖ 也可读 [ㅔ]。",
+    "examples": [
+      {
+        "surface": "의사",
+        "pronounced": "의사",
+        "audioKey": "phono:7-1:의사"
+      },
+      {
+        "surface": "회의",
+        "pronounced": "회이",
+        "audioKey": "phono:7-1:회의"
+      },
+      {
+        "surface": "시계",
+        "pronounced": "시계",
+        "audioKey": "phono:7-1:시계"
+      },
+      {
+        "surface": "지혜",
+        "pronounced": "지혜",
+        "audioKey": "phono:7-1:지혜"
+      },
+      {
+        "surface": "희망",
+        "pronounced": "히망",
+        "audioKey": "phono:7-1:희망"
+      },
+      {
+        "surface": "무늬",
+        "pronounced": "무니",
+        "audioKey": "phono:7-1:무늬"
+      },
+      {
+        "surface": "주의",
+        "pronounced": "주의",
+        "audioKey": "phono:7-1:주의"
+      },
+      {
+        "surface": "우리의",
+        "pronounced": "우리의",
+        "audioKey": "phono:7-1:우리의"
+      }
+    ]
+  }
+]

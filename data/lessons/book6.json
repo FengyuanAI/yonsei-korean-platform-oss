@@ -1,0 +1,192 @@
+[
+  {
+    "book": 6,
+    "lesson": 1,
+    "titleZh": "成功的人生",
+    "titleKo": "성공적인 삶",
+    "wordCount": 51,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 26
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 25
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 2,
+    "titleZh": "共生社会",
+    "titleKo": "더불어 사는 사회",
+    "wordCount": 45,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 22
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 23
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 3,
+    "titleZh": "男性与女性",
+    "titleKo": "남성과 여성",
+    "wordCount": 30,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 15
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 15
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 4,
+    "titleZh": "正确的选择",
+    "titleKo": "바른 선택",
+    "wordCount": 50,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 27
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 23
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 5,
+    "titleZh": "体育",
+    "titleKo": "스포츠",
+    "wordCount": 51,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 28
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 23
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 6,
+    "titleZh": "日益紧密的世界",
+    "titleKo": "가까워지는 세계",
+    "wordCount": 67,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 39
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 28
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 7,
+    "titleZh": "珍贵的文化遗产",
+    "titleKo": "소중한 문화유산",
+    "wordCount": 44,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 21
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 23
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 8,
+    "titleZh": "韩国人的生活",
+    "titleKo": "한국인의 생활",
+    "wordCount": 48,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 22
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 26
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 9,
+    "titleZh": "未来社会",
+    "titleKo": "미래 사회",
+    "wordCount": 52,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 27
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 25
+      }
+    ]
+  },
+  {
+    "book": 6,
+    "lesson": 10,
+    "titleZh": "职业道路与就业",
+    "titleKo": "진로와 취업",
+    "wordCount": 42,
+    "units": [
+      {
+        "unit": 1,
+        "titleZh": "第 1 单元",
+        "wordCount": 20
+      },
+      {
+        "unit": 2,
+        "titleZh": "第 2 单元",
+        "wordCount": 22
+      }
+    ]
+  }
+]

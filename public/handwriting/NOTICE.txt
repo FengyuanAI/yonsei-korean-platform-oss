@@ -1,0 +1,12 @@
+Korean handwriting recognition
+Model and dictionary from Rebeccaaaaaaaa/korean-handwriting-rec, Apache-2.0
+https://huggingface.co/Rebeccaaaaaaaa/korean-handwriting-rec/tree/5daa70e3889a5bc4a6294ca47c584d387d00b654
+Files: inference.onnx, model/ppocrv5_korean_dict.txt.
+Weights unchanged. Dictionary converted to JSON with CTC blank and space entries.
+Bundled at build time as a local worker with base64 data. No training data included.
+See LICENSE-models.txt.
+
+ONNX Runtime Web 1.24.3, MIT License
+Copyright (c) Microsoft Corporation
+https://github.com/microsoft/onnxruntime/tree/v1.24.3
+See LICENSE-onnxruntime.txt and ThirdPartyNotices-onnxruntime.txt.
