@@ -95,48 +95,44 @@ export type PracticeMode = keyof typeof practiceModes
 export const numeralKey = (item: NumberItem, mode: PracticeMode) => 'num:' + mode + ':' + item.id
 export function numberQuestions() {
   return numberItems.flatMap((item) =>
-    (Object.keys(practiceModes) as PracticeMode[]).map((mode) => {
-      const hear = mode === 'hear'
-      const other = numberItems.filter(
-        (x) =>
-          x.group === item.group &&
-          (item.group !== 'counter' || x.ko.split(' ')[1] === item.ko.split(' ')[1]),
-      )
-      const byRange = other.filter(
-        (x) =>
-          !['sino', 'native'].includes(x.group) ||
-          (item.value <= 20
-            ? x.value <= 20
-            : item.value < 100
-              ? x.value > 20 && x.value < 100
-              : x.value >= 100),
-      )
-      const answers = byRange.map((x) => (hear ? x.prompt : x.ko))
-      return {
-        id: numeralKey(item, mode),
-        type: groupTitles[item.group] + ' · ' + practiceModes[mode],
-        prompt: hear ? '再听一遍' : item.prompt,
-        answer: hear ? item.prompt : item.ko,
-        speak: hear ? item.ko : undefined,
-        responseAudio: item.ko,
-        explain: item.prompt + ' · ' + item.ko + '。' + item.note,
-        hint: hear
-          ? '听录音，选择对应的数字。'
-          : item.group === 'counter'
-            ? '只回答数词和量词，不写名词。'
-            : item.group === 'clock'
-              ? '用 시 和 분 完整读出时间。'
-              : item.group === 'money'
-                ? '用韩语写出金额和单位。'
-                : item.group === 'native'
-                  ? '用固有数词单独数数。'
-                  : '用汉字数词表示这个数字。',
-        alternatives:
-          item.group === 'clock' && !hear && item.value % 100 === 30
-            ? [item.ko.replace('삼십 분', '반')]
-            : undefined,
-        options: answers,
-      }
-    }),
+    (Object.keys(practiceModes) as PracticeMode[]).map((mode) => numberQuestion(item, mode)),
   )
+}
+export function numberQuestion(item: NumberItem, mode: PracticeMode) {
+  const hear = mode === 'hear'
+  const other = numberItems.filter(
+    (x) =>
+      x.group === item.group && (item.group !== 'counter' || x.ko.split(' ')[1] === item.ko.split(' ')[1]),
+  )
+  const byRange = other.filter(
+    (x) =>
+      !['sino', 'native'].includes(x.group) ||
+      (item.value <= 20 ? x.value <= 20 : item.value < 100 ? x.value > 20 && x.value < 100 : x.value >= 100),
+  )
+  const answers = byRange.map((x) => (hear ? x.prompt : x.ko))
+  return {
+    id: numeralKey(item, mode),
+    type: groupTitles[item.group] + ' · ' + practiceModes[mode],
+    prompt: hear ? '再听一遍' : item.prompt,
+    answer: hear ? item.prompt : item.ko,
+    speak: hear ? item.ko : undefined,
+    responseAudio: item.ko,
+    explain: item.prompt + ' · ' + item.ko + '。' + item.note,
+    hint: hear
+      ? '听录音，选择对应的数字。'
+      : item.group === 'counter'
+        ? '只回答数词和量词，不写名词。'
+        : item.group === 'clock'
+          ? '用 시 和 분 完整读出时间。'
+          : item.group === 'money'
+            ? '用韩语写出金额和单位。'
+            : item.group === 'native'
+              ? '用固有数词单独数数。'
+              : '用汉字数词表示这个数字。',
+    alternatives:
+      item.group === 'clock' && !hear && item.value % 100 === 30
+        ? [item.ko.replace('삼십 분', '반')]
+        : undefined,
+    options: answers,
+  }
 }

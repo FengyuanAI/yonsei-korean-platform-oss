@@ -37,20 +37,32 @@ import {
   PhTimer,
   PhArrowBendUpLeft,
 } from '@phosphor-icons/vue'
-import { forms, words, grammar, rules, verbs, pronunciation, label, tasks, shuffle } from './course'
+import {
+  forms,
+  wordsById,
+  wordsFor,
+  words,
+  grammar,
+  rules,
+  verbs,
+  pronunciation,
+  label,
+  tasks,
+  shuffle,
+} from './course'
 import { catalogue } from './course'
 import { unitTitle } from './units'
-import Numbers from './Numbers.vue'
-import Sounds from './Sounds.vue'
-import Listening from './Listening.vue'
-import Families from './Families.vue'
-import Sentences from './Sentences.vue'
-import Today from './Today.vue'
-import Shadow from './Shadow.vue'
-import families from '../data/families.json'
+const Numbers = defineAsyncComponent(() => import('./Numbers.vue'))
+const Sounds = defineAsyncComponent(() => import('./Sounds.vue'))
+const Listening = defineAsyncComponent(() => import('./Listening.vue'))
+const Families = defineAsyncComponent(() => import('./Families.vue'))
+const Sentences = defineAsyncComponent(() => import('./Sentences.vue'))
+const Today = defineAsyncComponent(() => import('./Today.vue'))
+const Shadow = defineAsyncComponent(() => import('./Shadow.vue'))
+import { rootsOf } from './roots'
 import { labKey } from './store'
 import type { Example } from '../shared'
-import { onUnmounted } from 'vue'
+import { defineAsyncComponent, onUnmounted } from 'vue'
 const drills = [
   ['发音与收音', PhWaveform],
   ['情景听力', PhHeadphones],
@@ -63,7 +75,8 @@ const familyRoot = ref('學')
 const reading = ref<Example>()
 
 import { contexts, clean } from './examples'
-import { init, storage, state, mark, validate } from './store'
+import { init, storage, state, mark, readCopy, hasBackup, replaceState } from './store'
+import { repair } from './backup'
 import type { VocabItem, PronunciationResult } from '../shared'
 import LessonScene from './LessonScene.vue'
 import BookScene from './BookScene.vue'
@@ -92,7 +105,8 @@ const tab = ref(0),
   onlyStars = ref(false),
   revealed = ref(false),
   ready = ref(false)
-const word = computed(() => words.find((w) => w.id === state.value.current) || words[0])
+const starSet = computed(() => new Set(state.value.stars))
+const word = computed(() => wordsById.get(state.value.current) || words[0])
 const lesson = computed(() => word.value.lesson)
 const book = computed(() => word.value.book)
 const bookLessons = computed(() => catalogue.filter((l) => l.book === book.value))
@@ -101,15 +115,13 @@ const position = (b: number, l: number) => (b === 1 ? l : b * 100 + l)
 const units = computed(() =>
   currentLesson.value.units.map((u) => unitTitle(book.value, lesson.value, u.unit, u.titleZh)),
 )
-const lessonWords = computed(() => words.filter((w) => w.book === book.value && w.lesson === lesson.value))
+const lessonWords = computed(() => wordsFor(book.value, lesson.value))
 const unit = computed(() => word.value.unit)
 const section = computed(() => lessonWords.value.filter((w) => w.unit === unit.value))
 const n = computed(() => section.value.indexOf(word.value))
 const list = computed(() =>
   (query.value.trim() || onlyStars.value ? lessonWords.value : section.value).filter(
-    (w) =>
-      (!onlyStars.value || state.value.stars.includes(w.id)) &&
-      (w.ko + ' ' + w.zh).includes(query.value.trim()),
+    (w) => (!onlyStars.value || starSet.value.has(w.id)) && (w.ko + ' ' + w.zh).includes(query.value.trim()),
   ),
 )
 const wordExample = computed(() =>
@@ -165,9 +177,7 @@ function changeLesson(index: number, b = pickerBook.value) {
   if (tab.value === 1) chooseGrammarSection(index, b)
   if (index === lesson.value && b === book.value) return
   const lastId = state.value.positions?.[position(b, index)]
-  const next =
-    words.find((w) => w.id === lastId && w.book === b && w.lesson === index) ||
-    words.find((w) => w.book === b && w.lesson === index)
+  const next = wordsFor(b, index).find((w) => w.id === lastId) || wordsFor(b, index)[0]
   if (!next) return
   state.value.lastLesson = { ...state.value.lastLesson, [book.value]: lesson.value, [b]: index }
   state.value.positions = { ...state.value.positions, [position(book.value, lesson.value)]: word.value.id }
@@ -185,11 +195,7 @@ const modal = ref<HTMLDialogElement>(),
   serial = ref(0),
   readout = ref<PronunciationResult>()
 const now = ref(Date.now())
-const roots = computed(() =>
-  families
-    .filter((f) => f.ids.includes(word.value.id))
-    .sort((a, b) => (word.value.hanja?.indexOf(a.ch) ?? 0) - (word.value.hanja?.indexOf(b.ch) ?? 0)),
-)
+const roots = computed(() => rootsOf(word.value))
 const samples = computed(() => {
   const current = { ko: word.value.ko, zh: word.value.zh }
   const all = [
@@ -202,7 +208,7 @@ const samples = computed(() => {
   return Array.from(new Map(all.map((s) => [s.ko, s])).values())
 })
 function goWord(id: string) {
-  const next = words.find((w) => w.id === id)
+  const next = wordsById.get(id)
   if (!next) return
   changeLesson(next.lesson, next.book)
   clearFilter()
@@ -258,7 +264,7 @@ function status(id: string) {
 }
 const known = computed(() => lessonWords.value.filter((w) => status(w.id) === 'known').length)
 const ids = new Set(words.map((w) => w.id)),
-  keys = new Set(tasks.keys())
+  keys = tasks
 let ticker: number
 function say(s: string) {
   msg.value = s
@@ -334,7 +340,7 @@ function daily(prefix: string) {
   start(section.value.map((w) => prefix + ':' + w.id))
 }
 function drill(prefix: string) {
-  start([...keys].filter((s) => s.startsWith(prefix)))
+  start([...keys.keys()].filter((s) => s.startsWith(prefix)))
 }
 function detail(p: PronunciationResult) {
   readout.value = p
@@ -353,6 +359,23 @@ function openGrammar(id: string) {
   grammarId.value = id
   switchTab(1)
 }
+async function previousBackup() {
+  try {
+    const previous = await readCopy()
+    if (previous === undefined) throw Error()
+    const a = document.createElement('a')
+    a.download = '韩语学习-替换前副本.json'
+    a.href = URL.createObjectURL(
+      new Blob([typeof previous === 'string' ? previous : JSON.stringify(previous)], {
+        type: 'application/json',
+      }),
+    )
+    a.click()
+    setTimeout(() => URL.revokeObjectURL(a.href), 1000)
+  } catch {
+    say('无法读取替换前的副本')
+  }
+}
 function backup() {
   const a = document.createElement('a')
   a.download = '韩语自习室-全六册-进度.json'
@@ -368,17 +391,23 @@ async function restore(e: Event) {
   try {
     if (file.size > 20000000) throw Error()
     const incoming = JSON.parse(await file.text())
-    // Private-edition listening tracks and the original scenes use different content IDs.
     const retired = Object.keys(incoming?.results || {}).filter((k) =>
       /^lab:listening:listen:l(?:[1-9]|10)-p[0-9]{1,3}-[1-9]$/.test(k),
     )
-    for (const id of retired) delete incoming.results[id]
-    const s = validate(incoming, ids, keys)
-    const note = retired.length
-      ? '两版听力内容不同，将跳过 ' + retired.length + ' 条旧听力题记录，保留每日统计。\n'
-      : ''
+    const { state: s, dropped } = repair(incoming, ids, keys, labKey)
+    const note =
+      retired.length && retired.length === dropped
+        ? `两版听力内容不同，将跳过 ${retired.length} 条旧听力题记录，保留其余进度和每日统计。\n`
+        : dropped
+          ? `两版题库可能不同，将跳过 ${dropped} 条无法识别的旧记录，保留其余进度和每日统计。\n`
+          : ''
     if (confirm(note + '用该备份替换开源版的六册记录和收藏？')) {
-      state.value = s
+      try {
+        await replaceState(s)
+      } catch {
+        say('无法保存替换前的副本，已取消导入')
+        return
+      }
       query.value = ''
       onlyStars.value = false
       revealed.value = false
@@ -395,6 +424,12 @@ let audio: HTMLAudioElement | undefined
 declare const __LOCAL_CLIPS__: Record<string, string>
 const soundFiles = new Map(Object.entries(__LOCAL_CLIPS__))
 let finishClip: (() => void) | undefined
+let voices: SpeechSynthesisVoice[] = []
+let resumeSpeech: (() => void) | undefined
+function refreshVoices() {
+  voices = window.speechSynthesis?.getVoices() ?? []
+  if (voices.length) resumeSpeech?.()
+}
 function stopAudio() {
   const end = finishClip
   finishClip = undefined
@@ -406,7 +441,10 @@ function stopAudio() {
 function speak(text: string, rate?: number): Promise<void> {
   stopAudio()
   return new Promise((resolve) => {
+    let timer: number | undefined
     const finish = () => {
+      clearTimeout(timer)
+      if (resumeSpeech === deliver) resumeSpeech = undefined
       if (finishClip === finish) finishClip = undefined
       resolve()
     }
@@ -420,10 +458,23 @@ function speak(text: string, rate?: number): Promise<void> {
         finish()
         return
       }
+      if (!voices.length) refreshVoices()
+      if (voices.length) return deliver()
+      // Some browsers populate voices asynchronously on the first click.
+      resumeSpeech = deliver
+      timer = window.setTimeout(() => {
+        refreshVoices()
+        if (resumeSpeech === deliver) deliver()
+      }, 650)
+    }
+    function deliver() {
+      if (finishClip !== finish) return
+      clearTimeout(timer)
+      resumeSpeech = undefined
       const utter = new SpeechSynthesisUtterance(text)
-      const v = speechSynthesis.getVoices().find((v) => v.lang.toLowerCase().startsWith('ko'))
+      const v = voices.find((v) => /^ko(?:[-_]|$)/i.test(v.lang))
       if (v) utter.voice = v
-      else if (speechSynthesis.getVoices().length) {
+      else {
         say('未找到韩语语音，请安装韩语语音包或配置本地音频。')
         finish()
         return
@@ -436,7 +487,12 @@ function speak(text: string, rate?: number): Promise<void> {
           say('朗读不可用，请检查设备的韩语语音包')
         finish()
       }
-      speechSynthesis.speak(utter)
+      try {
+        speechSynthesis.speak(utter)
+      } catch {
+        say('朗读不可用，请检查设备的韩语语音包')
+        finish()
+      }
     }
     const url = soundFiles.get(text)
     if (!url) {
@@ -469,26 +525,43 @@ watch([word, tab], async () => {
     p.scrollTop = Math.max(0, row.offsetTop - p.clientHeight / 2)
   }
 })
+function onKey(e: KeyboardEvent) {
+  if (
+    mode.value ||
+    tab.value ||
+    e.ctrlKey ||
+    e.metaKey ||
+    e.altKey ||
+    e.isComposing ||
+    (e.target instanceof Element && e.target.matches('input,select,textarea,[contenteditable]'))
+  )
+    return
+  if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
+    e.preventDefault()
+    move(e.key === 'ArrowRight' ? 1 : -1)
+  }
+}
+function onStorageError(e: Event) {
+  const message = (e as CustomEvent<string>).detail
+  say(message || '学习记录保存失败，请到学习设置导出备份')
+}
+let stopSaving: (() => void) | undefined
 onMounted(async () => {
   state.value.current = words[0].id
-  await init(ids, keys)
+  stopSaving = await init(ids, keys)
+  if (/已忽略|已暂停/.test(storage.value)) say(storage.value)
   ready.value = true
-  window.speechSynthesis?.getVoices()
-  window.addEventListener('keydown', (e) => {
-    if (
-      mode.value ||
-      tab.value ||
-      e.ctrlKey ||
-      e.metaKey ||
-      e.altKey ||
-      (e.target as Element)?.matches('input,select,textarea')
-    )
-      return
-    if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') {
-      e.preventDefault()
-      move(e.key === 'ArrowRight' ? 1 : -1)
-    }
-  })
+  refreshVoices()
+  window.speechSynthesis?.addEventListener?.('voiceschanged', refreshVoices)
+  window.addEventListener('keydown', onKey)
+  window.addEventListener('korean-study-storage-error', onStorageError)
+})
+onUnmounted(() => {
+  window.speechSynthesis?.removeEventListener?.('voiceschanged', refreshVoices)
+  stopSaving?.()
+  stopAudio()
+  window.removeEventListener('keydown', onKey)
+  window.removeEventListener('korean-study-storage-error', onStorageError)
 })
 function toggleHint() {
   state.value.hide = !state.value.hide
@@ -519,17 +592,25 @@ function showVerbCard() {
           v-for="([name, icon], i) in nav"
           :key="name"
           :class="{ active: i === tab }"
+          :aria-current="i === tab ? 'page' : undefined"
           @click="switchTab(i)"
         >
           <component :is="icon" />{{ name }}
         </button>
-        <button :class="{ active: tab >= 6 }" @click="switchTab(6)"><PhSquaresFour />专项训练</button>
+        <button
+          :class="{ active: tab >= 6 }"
+          :aria-current="tab >= 6 ? 'page' : undefined"
+          @click="switchTab(6)"
+        >
+          <PhSquaresFour />专项训练
+        </button>
       </nav>
       <div class="tools">
         <button
           class="today-link"
           aria-label="今日计划"
           :class="{ selected: tab === 5 }"
+          :aria-pressed="tab === 5"
           @click="switchTab(5)"
         >
           <PhCalendarDots /><span>今日计划</span>
@@ -546,6 +627,7 @@ function showVerbCard() {
         v-for="([name, icon], i) in drills"
         :key="name"
         :class="{ selected: tab === 6 + i }"
+        :aria-pressed="tab === 6 + i"
         @click="i === 4 ? shadow() : switchTab(6 + i)"
       >
         <component :is="icon" />{{ name }}
@@ -664,10 +746,10 @@ function showVerbCard() {
               <button
                 class="star icon"
                 aria-label="收藏词卡"
-                :aria-pressed="state.stars.includes(word.id)"
+                :aria-pressed="starSet.has(word.id)"
                 @click="star"
               >
-                <PhBookmarkSimple :weight="state.stars.includes(word.id) ? 'fill' : 'regular'" />
+                <PhBookmarkSimple :weight="starSet.has(word.id) ? 'fill' : 'regular'" />
               </button>
               <div class="face" :key="word.id">
                 <div class="term">
@@ -763,7 +845,13 @@ function showVerbCard() {
             />
           </div>
           <div class="words">
-            <button v-for="w in list" :key="w.id" :class="{ selected: w.id === word.id }" @click="choose(w)">
+            <button
+              v-for="w in list"
+              :key="w.id"
+              :aria-current="w.id === word.id ? 'true' : undefined"
+              :class="{ selected: w.id === word.id }"
+              @click="choose(w)"
+            >
               <i :class="status(w.id)"
                 ><PhCheckCircle v-if="status(w.id) === 'known'" weight="fill" /><PhArrowCounterClockwise
                   v-else-if="status(w.id) === 'again'"
@@ -904,7 +992,13 @@ function showVerbCard() {
       韩语自习室 · 非官方学习工具 &nbsp; <a href="./CREDITS.txt" target="_blank" rel="noopener">来源与许可</a>
     </footer>
   </main>
-  <dialog :class="{ large: mode === '专项复习' }" ref="modal" @cancel="close" @click.self="close">
+  <dialog
+    :class="{ large: mode === '专项复习' }"
+    :aria-label="mode || '对话框'"
+    ref="modal"
+    @cancel="close"
+    @click.self="close"
+  >
     <div class="inside">
       <button class="exit icon" @click="close" aria-label="关闭"><PhX /></button>
       <Practice
@@ -955,7 +1049,8 @@ function showVerbCard() {
           <label class="row">默认隐藏中文<input type="checkbox" v-model="state.hide" /></label>
           <p>优先使用自备音频，缺少时调用浏览器韩语语音。语音服务可能联网。录音和手写识别在本机完成。</p>
           <h3>学习记录</h3>
-          <p>{{ storage }}。开源版与个人版分开保存。可导入个人版备份，旧听力题不迁移。</p>
+          <button v-if="hasBackup" @click="previousBackup" class="plainplay">导出替换前副本</button>
+          <p role="status">{{ storage }}。开源版与个人版分开保存。可导入个人版备份，旧听力题不迁移。</p>
           <div class="training">
             <button @click="backup"><PhDownloadSimple />导出备份</button
             ><label

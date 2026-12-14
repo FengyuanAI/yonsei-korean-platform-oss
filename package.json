@@ -5,12 +5,12 @@
   "version": "1.0.0",
   "scripts": {
     "dev": "npm run prepare:assets && vite",
-    "prepare:assets": "node scripts/notices.mjs && node scripts/pack-handwriting.mjs",
+    "prepare:assets": "node scripts/build-drill-keys.mjs && node scripts/notices.mjs && node scripts/pack-handwriting.mjs",
     "build": "npm run prepare:assets && vue-tsc --noEmit && vite build && vite build --mode standalone",
     "build:web": "npm run prepare:assets && vue-tsc --noEmit && vite build",
     "preview": "vite preview",
-    "test": "node --test tests/engine/*.test.mjs && node scripts/verify-books-2-to-6.mjs",
-    "test:ui": "node tests/ui.mjs && node tests/lessons-ui.mjs && node tests/scenes.mjs && node tests/books-ui.mjs && node tests/training-ui.mjs && node tests/ink-ui.mjs && node tests/web.mjs",
+    "test": "node scripts/build-drill-keys.mjs --check && node --test tests/engine/*.test.mjs && node scripts/verify-books-2-to-6.mjs",
+    "test:ui": "node tests/ui.mjs && node tests/lessons-ui.mjs && node tests/scenes.mjs && node tests/books-ui.mjs && node tests/training-ui.mjs && node tests/ink-ui.mjs && node tests/progress-ui.mjs && node tests/web.mjs",
     "check": "npm test && npm run build && npm run test:ui"
   },
   "dependencies": {

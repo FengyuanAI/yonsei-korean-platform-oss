@@ -328,7 +328,13 @@ onBeforeUnmount(() => emit('stop'))
         <button class="subtle" @click="speak(currentScramble.ko)"><PhSpeakerHigh />听参考句读音</button>
       </div>
 
-      <div v-if="scrambleChecked !== null" class="feedback" :class="{ ok: scrambleChecked }">
+      <div
+        v-if="scrambleChecked !== null"
+        class="feedback"
+        role="status"
+        aria-live="polite"
+        :class="{ ok: scrambleChecked }"
+      >
         <div class="fb-head">
           <PhCheckCircle v-if="scrambleChecked" weight="fill" />
           <PhXCircle v-else weight="fill" />

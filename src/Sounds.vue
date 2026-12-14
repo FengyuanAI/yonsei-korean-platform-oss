@@ -292,6 +292,8 @@ onBeforeUnmount(() => emit('stop'))
       <div
         v-if="selectedOption !== null"
         class="feedback"
+        role="status"
+        aria-live="polite"
         :class="{ ok: selectedOption === currentQuiz.answer }"
       >
         <div class="fb-head">
