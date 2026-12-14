@@ -1,7 +1,32 @@
-import { defineConfig } from 'vite'
+import { defineConfig, type Plugin } from 'vite'
 import { existsSync, readFileSync, statSync, mkdirSync, copyFileSync } from 'node:fs'
 import vue from '@vitejs/plugin-vue'
 import { viteSingleFile } from 'vite-plugin-singlefile'
+
+// File double-clicks use the static launcher. Vite alone serves the TypeScript entry.
+// Strip the launcher from every build so a moved or renamed desktop copy never redirects.
+function localEntry(standalone: boolean): Plugin {
+  return {
+    name: 'local-entry',
+    transformIndexHtml: {
+      order: 'pre',
+      handler(html) {
+        return html.replace(
+          /<body\b[^>]*>[\s\S]*?<\/body>/,
+          '<body><div id="app"></div><script type="module" src="/src/main.ts"></script></body>',
+        )
+      },
+    },
+    generateBundle() {
+      if (standalone)
+        this.emitFile({
+          type: 'asset',
+          fileName: 'launch.js',
+          source: "location.replace('./dist/index.html' + location.search + location.hash)\n",
+        })
+    },
+  }
+}
 
 // Audio packs are optional. Only same-origin media with a flat file name can be registered.
 function audioIndex(): Record<string, string> {
@@ -32,6 +57,7 @@ export default defineConfig(({ mode }) => {
     publicDir: standalone ? '.generated/standalone' : '.generated/web',
     cacheDir: 'node_modules/.vite',
     plugins: [
+      localEntry(standalone),
       {
         name: 'opt-in-local-audio',
         writeBundle(options) {

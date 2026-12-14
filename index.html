@@ -6,8 +6,25 @@
     <meta name="theme-color" content="#fbfaf6" />
     <title>韩语自习室 · 开源版</title>
   </head>
-  <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+  <body
+    style="
+      max-width: 36rem;
+      margin: 12vh auto;
+      padding: 1.5rem;
+      font: 17px/1.8 system-ui;
+      color: #183c37;
+      background: #fbfaf6;
+    "
+  >
+    <main>
+      <h1>韩语自习室</h1>
+      <p><a style="color: #106b5c" href="./dist/index.html">打开离线学习页面 →</a></p>
+      <p>如果没有自动打开，请检查 <code>dist</code> 文件夹是否完整。</p>
+      <p>
+        如果下载的是源码，请在项目目录中依次运行 <code>npm ci</code> 和
+        <code>npm run build</code>，再刷新此页。
+      </p>
+    </main>
+    <script src="./dist/launch.js"></script>
   </body>
 </html>

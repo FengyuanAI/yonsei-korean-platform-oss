@@ -118,6 +118,8 @@ npm run build
 
 ### 运行与加载
 
+构建后双击项目根目录的 `index.html` 会自动打开 `dist/index.html`。网页部署仍使用 `dist-web/`。仅下载源码时，请先运行 `npm ci` 和 `npm run build`。
+
 网页版按需加载汉字词族、听力、组句等面板，六册基础课表与词条保持可用。题目与活用在首次使用时计算。单文件版会内联这些面板，可通过本地文件协议运行。更新专项数据后运行 `npm run prepare:assets` 生成 `data/drill-keys.json`。更新词源后运行 `node scripts/build-families.mjs`。测试会对比词卡入口和词族索引。
 
 ### 学习进度与备份

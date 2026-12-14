@@ -10,7 +10,7 @@
     "build:web": "npm run prepare:assets && vue-tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "node scripts/build-drill-keys.mjs --check && node --test tests/engine/*.test.mjs && node scripts/verify-books-2-to-6.mjs",
-    "test:ui": "node tests/ui.mjs && node tests/lessons-ui.mjs && node tests/scenes.mjs && node tests/books-ui.mjs && node tests/training-ui.mjs && node tests/ink-ui.mjs && node tests/progress-ui.mjs && node tests/web.mjs",
+    "test:ui": "node tests/entry-ui.mjs && node tests/ui.mjs && node tests/lessons-ui.mjs && node tests/scenes.mjs && node tests/books-ui.mjs && node tests/training-ui.mjs && node tests/ink-ui.mjs && node tests/progress-ui.mjs && node tests/web.mjs",
     "check": "npm test && npm run build && npm run test:ui"
   },
   "dependencies": {
