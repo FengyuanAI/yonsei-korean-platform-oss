@@ -1,5 +1,11 @@
 # 韩语自习室 · 한국어 자습실 · Korean Study Room
 
+**[下载桌面版 · 데스크톱 다운로드 · Download for desktop (v1.1.0)][desktop]** | [网页部署包 · 웹 배포용 · Web build][web] | [更新说明 · 변경 사항 · Release notes][release]
+
+[desktop]: https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/download/v1.1.0/korean-study-room-desktop-v1.1.0.zip
+[web]: https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/download/v1.1.0/korean-study-room-web-v1.1.0.zip
+[release]: https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/tag/v1.1.0
+
 [한국어](#한국어) · [中文](#中文) · [English](#english)
 
 《延世韩国语》1–6 册配套的韩语自学工具，面向中文使用者。
@@ -25,7 +31,10 @@ A self-study Korean learning tool for Chinese speakers, organized by *Yonsei Kor
 
 ### 바로 사용하기 (설치 불필요)
 
-[Releases](https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/latest)에서 `korean-study-room-desktop-*.zip`을 내려받아 압축을 푼 뒤 `index.html`을 더블클릭하면 바로 학습할 수 있습니다. 옆의 `handwriting` 폴더와 `CREDITS.txt`를 함께 두세요.
+1. [데스크톱 ZIP][desktop]을 내려받아 압축을 모두 풉니다. GitHub의 **Source code**는 직접 빌드할 때 사용합니다.
+2. `korean-study-room-desktop` 폴더에서 `index.html`을 더블클릭합니다. `handwriting` 폴더와 `CREDITS.txt`를 함께 보관하세요.
+
+**업데이트 전** 기존 앱의 **学习设置 → 导出备份**에서 학습 기록을 내보내세요. 새 폴더에서 기록이 보이지 않으면 **学习设置 → 导入备份**으로 복원할 수 있습니다.
 
 ### 소스에서 실행하기
 
@@ -43,6 +52,8 @@ npm run dev     # 개발 서버 실행 후 터미널에 표시된 주소(보통 
 ```sh
 npm run build
 ```
+
+빌드가 끝나면 프로젝트 최상위 폴더의 `index.html`을 열어도 자동으로 `dist/index.html`로 이동합니다.
 
 - `dist/index.html`: 더블클릭해서 바로 여는 데스크톱(오프라인) 버전입니다. 옆에 있는 `handwriting` 폴더와 `CREDITS.txt`를 함께 두세요.
 - `dist-web/`: 웹 배포용입니다. `npm run preview`로 로컬에서 미리 보거나, HTTPS 웹 서버에 이 폴더의 내용만 올리세요. 서버는 `.wasm` 파일을 `application/wasm`, `.mjs` 파일을 JavaScript MIME 유형으로 제공해야 합니다.
@@ -64,6 +75,8 @@ npm run build
 
 ### 학습 기록과 백업
 
+기록을 가져올 때 유효한 항목과 일별 통계는 유지됩니다. 가져오기 직전의 기록은 **学习设置 → 导出替换前副本**에서 내보낼 수 있습니다. 가장 최근의 사본 하나만 보관합니다.
+
 학습 기록은 현재 브라우저에만 저장되며 클라우드 동기화는 없습니다. 브라우저 데이터를 지우거나, 기기를 바꾸거나, 사이트 주소를 바꾸기 전에 오른쪽 위 **学习设置 → 导出备份**(학습 설정 → 백업 내보내기)으로 JSON 파일을 저장하고, 같은 메뉴에서 다시 가져오세요.
 
 ---
@@ -79,7 +92,12 @@ npm run build
 
 ### 直接下载使用（免安装）
 
-在 [Releases](https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/latest) 下载 `korean-study-room-desktop-*.zip`，解压后双击 `index.html` 即可直接学习。请保留旁边的 `handwriting` 文件夹和 `CREDITS.txt`。
+1. 下载[桌面版 ZIP][desktop]，将整个压缩包解压。GitHub 的 **Source code** 供自行构建使用。
+2. 打开 `korean-study-room-desktop` 文件夹，双击 `index.html`。请保留同目录的 `handwriting` 文件夹和 `CREDITS.txt`。
+
+**升级前**，请先在旧版的 **学习设置 → 导出备份** 保存进度。新目录中若看不到原记录，可在 **学习设置 → 导入备份** 中恢复。
+
+需要自行部署网站时，下载[网页部署包][web]，将 `korean-study-room-web` 内的文件上传到静态服务器。本地双击使用请选择桌面版。
 
 ### 从源码运行
 
@@ -143,7 +161,10 @@ npm run build
 
 ### Quick start (no installation)
 
-Download `korean-study-room-desktop-*.zip` from [Releases](https://github.com/FengyuanAI/yonsei-korean-platform-oss/releases/latest), unzip it, and double-click `index.html` to start learning. Keep the `handwriting` folder and `CREDITS.txt` next to it.
+1. Download the [desktop ZIP][desktop] and extract the entire archive. GitHub’s **Source code** archives require a build step.
+2. Open `korean-study-room-desktop` and double-click `index.html`. Keep the `handwriting` folder and `CREDITS.txt` beside it.
+
+**Before upgrading**, export your progress from the old version using **学习设置 → 导出备份**. If the new folder opens with an empty history, restore the JSON file using **学习设置 → 导入备份**.
 
 ### Run from source
 
@@ -161,6 +182,8 @@ npm run dev     # start the dev server, then open the URL shown in the terminal 
 ```sh
 npm run build
 ```
+
+After building, you can also double-click `index.html` at the project root. It opens `dist/index.html` automatically.
 
 - `dist/index.html`: Desktop (offline) build — just double-click it. Keep the `handwriting` folder and `CREDITS.txt` next to it.
 - `dist-web/`: Web build. Preview locally with `npm run preview`, or upload only this folder's contents to an HTTPS site. Your server must serve `.wasm` as `application/wasm` and `.mjs` with a JavaScript MIME type.
@@ -181,6 +204,8 @@ npm run build
 - Recordings, handwriting, and study history are never uploaded.
 
 ### Progress & backup
+
+Imports retain valid records and daily totals when an old item is missing. **学习设置 → 导出替换前副本** exports the most recent pre-import snapshot.
 
 Progress is stored only in the current browser; there is no cloud sync. Before clearing browser data, switching devices, or changing the site URL, use **学习设置 → 导出备份** (Settings → Export backup, top right) to save a JSON file, and import it from the same menu to restore.
 
