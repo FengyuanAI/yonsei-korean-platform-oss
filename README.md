@@ -22,6 +22,8 @@ A self-study Korean learning tool for Chinese speakers, organized by *Yonsei Kor
 
 ### 주요 기능
 
+- 최신 소스에는 12가지 활용형, 유형별 검색, 받아쓰기와 TOPIK 51~53번 문장 완성 연습이 있습니다. v1.1.0 배포 파일에는 포함되지 않습니다. 개인 자료는 「词形活用 → TOPIK 重点」에서 가져오세요. 기기를 바꾸면 학습 기록보다 자료를 먼저 가져오세요.
+
 > 앱 화면은 중국어로 되어 있습니다. 아래 괄호 안에 실제 메뉴 이름을 함께 적었습니다.
 
 - **단어·문법·활용**: 왼쪽 위에서 권과 과를 선택합니다. 총 60과, 220개 어휘 단원, 4,445개 어휘·표현, 396개 문법 항목을 제공합니다. 단어 카드 아래의 한자를 누르면 같은 한자를 쓰는 단어 묶음(한자어 가족)을 볼 수 있습니다.
@@ -84,6 +86,9 @@ npm run build
 ## 中文
 
 ### 主要功能
+
+- **新版源码中的词形活用** 支持十二格、跨册速查、规律筛选、短语、同形词辨析和遮盖默写。「专项训练 → TOPIK 写作」提供 51–53 题原创示例。补句按参考用语判分。上面的 v1.1.0 下载包未包含这些更新。
+- **可选的本机资料包** 在「词形活用 → TOPIK 重点」导入兼容的 `form-bank.json`，仅存于当前浏览器。程序按原形、词性与类型合并词条，合并出处，按韩文去重例句。进度备份不含资料包。迁移设备时先导入相同资料包，再恢复学习进度。公开构建仅含词卡关联、规则和原创练习，不内置个人 TOPIK 资料。
 
 - **单词、语法、活用**：左上角切换册次和课次。共 60 课、220 个词汇单元、4,445 条词汇与表达、396 个语法学习项。点击词卡下方的汉字可查看汉字词族。
 - **专项训练**：发音与收音、情景听力、汉字词家族、组句与辨析、跟读对比，以及音变、两套数词和时间表达练习。第一册有 30 段新编情景对话（每课 3 段），附译文、要点与自评。
@@ -151,6 +156,8 @@ npm run build
 ## English
 
 ### Features
+
+- The source build adds twelve forms, a cross-book search, phrase practice, contrast drills and original TOPIK 51–53 prompts. The v1.1.0 downloads predate these features. Import an optional local `form-bank.json` under 词形活用 → TOPIK 重点 before restoring progress on a new device. The browser stores the bank separately from progress backups.
 
 > The app interface is in Chinese; actual menu names are shown in parentheses.
 

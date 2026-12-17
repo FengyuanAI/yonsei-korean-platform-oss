@@ -69,6 +69,7 @@ const drills = [
   ['汉字词家族', PhTreeStructure],
   ['组句与辨析', PhPuzzlePiece],
   ['跟读对比', PhMicrophone],
+  ['TOPIK 写作', PhBookOpen],
 ] as const
 const modules = { sounds: Sounds, listening: Listening, sentences: Sentences }
 const familyRoot = ref('學')
@@ -81,6 +82,81 @@ import type { VocabItem, PronunciationResult } from '../shared'
 import LessonScene from './LessonScene.vue'
 import BookScene from './BookScene.vue'
 import Practice from './Practice.vue'
+import { defineAsyncComponent as loadComponent } from 'vue'
+import { library, hasTag, keyOf, studyTasks, buildIndex, question } from './formLibrary'
+import { restoreBank } from './formSource'
+import { slots, endings } from './engines/paradigm'
+import { analyzePronunciation as pronounceGrid } from './engines'
+const FormAtlas = loadComponent(() => import('./FormAtlas.vue'))
+const atlasModes = [
+  '本课活用',
+  '全库速查',
+  '按规律',
+  'TOPIK 重点',
+  '综合补充',
+  '词组与短语',
+  '易错对照',
+  '例句与搭配',
+  'TOPIK 写作',
+]
+const atlasMode = ref('本课活用'),
+  atlasId = ref('')
+function openAtlas(name: string, id = '') {
+  stopAudio()
+  atlasMode.value = name
+  atlasId.value = id
+}
+function openEntry(id: string) {
+  const r = library.value.links.get(id)
+  if (!r) return
+  switchTab(2)
+  openAtlas('全库速查', keyOf(r))
+}
+const cardEntry = computed(() => library.value.links.get(word.value.id))
+const verbEntry = computed(() => library.value.links.get(verb.value?.id))
+const lessonGrid = computed(() => {
+  const w = verb.value,
+    r = verbEntry.value
+  if (!w) return []
+  const old = forms.get(w.id) || []
+  if (!r || r.ko !== w.ko) return old
+  const mapping = [
+    'present',
+    'past',
+    'formal',
+    'condition',
+    'reason',
+    'connection',
+    'modifier_present',
+    'modifier_past',
+    'modifier_future',
+    'and',
+    'but',
+    'plain',
+  ]
+  const rows = old.map((f) => {
+    const i = mapping.indexOf(f.form)
+    if (i === -1 || f.surface === r.forms[i]) return f
+    return { ...f, surface: r.forms[i], pronunciation: pronounceGrid(r.forms[i]), ruleNote: endings[i] }
+  })
+  return [
+    ...rows,
+    ...mapping.flatMap((form, i) =>
+      old.some((f) => f.form === form)
+        ? []
+        : [
+            {
+              form,
+              surface: r.forms[i],
+              labelZh: slots[i],
+              ruleNote: endings[i],
+              pronunciation: pronounceGrid(r.forms[i]),
+              grammarId: undefined,
+            },
+          ],
+    ),
+  ]
+})
 
 const books = [1, 2, 3, 4, 5, 6]
 const bookName = (b: number) => '第' + '一二三四五六'[b - 1] + '册'
@@ -273,6 +349,7 @@ function say(s: string) {
 }
 function switchTab(i: number) {
   stopAudio()
+  if (i === 2) openAtlas('本课活用')
   if (i === 2 && forms.has(word.value.id)) verbId.value = word.value.id
   now.value = Date.now()
   tab.value = i
@@ -328,7 +405,7 @@ function start(a: string[], retry = false) {
     return
   }
   if (!retry) specialQueue.value = a.filter(labKey)
-  run.value = shuffle(a.filter((id) => tasks.has(id)))
+  run.value = shuffle(a.filter((id) => studyTasks.has(id)))
   if (!run.value.length) {
     afterBatch()
     return
@@ -394,7 +471,7 @@ async function restore(e: Event) {
     const retired = Object.keys(incoming?.results || {}).filter((k) =>
       /^lab:listening:listen:l(?:[1-9]|10)-p[0-9]{1,3}-[1-9]$/.test(k),
     )
-    const { state: s, dropped } = repair(incoming, ids, keys, labKey)
+    const { state: s, dropped } = repair(incoming, ids, studyTasks, labKey)
     const note =
       retired.length && retired.length === dropped
         ? `两版听力内容不同，将跳过 ${retired.length} 条旧听力题记录，保留其余进度和每日统计。\n`
@@ -548,7 +625,13 @@ function onStorageError(e: Event) {
 let stopSaving: (() => void) | undefined
 onMounted(async () => {
   state.value.current = words[0].id
-  stopSaving = await init(ids, keys)
+  try {
+    const pack = await restoreBank()
+    if (pack) library.value = buildIndex(pack)
+  } catch {
+    say('未能读取本机变形包，请重新导入。')
+  }
+  stopSaving = await init(ids, studyTasks)
   if (/已忽略|已暂停/.test(storage.value)) say(storage.value)
   ready.value = true
   refreshVoices()
@@ -628,7 +711,7 @@ function showVerbCard() {
         :key="name"
         :class="{ selected: tab === 6 + i }"
         :aria-pressed="tab === 6 + i"
-        @click="i === 4 ? shadow() : switchTab(6 + i)"
+        @click="i === 4 ? shadow() : i === 5 ? (switchTab(11), openAtlas('TOPIK 写作')) : switchTab(6 + i)"
       >
         <component :is="icon" />{{ name }}
       </button>
@@ -664,10 +747,20 @@ function showVerbCard() {
       @result="(id, pass, label) => extraResult('sentences', id, pass, label)"
     />
     <Shadow v-else-if="tab === 10 && !mode" :samples="samples" :play-clip="speak" @stop="stopAudio" />
+    <FormAtlas
+      v-if="tab === 11"
+      :mode="atlasMode"
+      :key="atlasMode"
+      @play="speak"
+      @jump="goWord"
+      @detail="detail"
+      @stop="stopAudio"
+      @start="start"
+    />
     <template v-if="tab < 5">
       <div class="heading between">
         <div>
-          <div v-if="tab <= 2" class="eyebrow selectors">
+          <div v-if="tab < 2 || (tab === 2 && atlasMode === '本课活用')" class="eyebrow selectors">
             <label class="jump volume"
               >{{ bookName(pickerBook) }}<PhCaretDown weight="bold" />
               <select
@@ -709,7 +802,23 @@ function showVerbCard() {
           <progress :value="known" :max="lessonWords.length" />
         </button>
       </div>
-      <Numbers v-if="tab === 4" @play="speak" @stop="stopAudio" />
+      <div v-if="tab === 2" class="atlas-tabs">
+        <button v-for="name in atlasModes" :aria-pressed="atlasMode === name" @click="openAtlas(name)">
+          {{ name }}
+        </button>
+      </div>
+      <FormAtlas
+        v-if="tab === 2 && atlasMode !== '本课活用'"
+        :key="atlasMode"
+        :mode="atlasMode"
+        :initial="atlasId"
+        @play="speak"
+        @jump="goWord"
+        @detail="detail"
+        @stop="stopAudio"
+        @start="start"
+      />
+      <Numbers v-else-if="tab === 4" @play="speak" @stop="stopAudio" />
       <div v-else-if="tab === 0" class="layout">
         <section>
           <div class="panel study">
@@ -814,6 +923,8 @@ function showVerbCard() {
               </button>
               <button v-if="book === 1 && lesson === 1 && word.ko === '왔습니다'" @click="openOda">
                 原形 오다 <PhArrowRight /></button
+              ><button v-if="cardEntry" @click="openEntry(word.id)">
+                {{ hasTag(cardEntry) ? 'TOPIK · ' : '' }}十二格 <PhArrowRight /></button
               ><button v-if="forms.has(word.id)" @click="switchTab(2)">查看活用 <PhArrowRight /></button
               ><button v-for="g in suggested.slice(0, 3)" :key="g.id" @click="openGrammar(g.id)">
                 {{ g.pattern }} <PhArrowRight />
@@ -949,7 +1060,12 @@ function showVerbCard() {
               <button class="primary" @click="drill('form:' + verb.id + ':')">活用练习</button>
             </div>
             <button class="subtle" @click="showVerbCard"><PhArrowBendUpLeft />查看原词卡</button>
-            <div v-for="f in forms.get(verb.id)" :key="f.form" class="row">
+            <div v-if="verbEntry" class="links">
+              <button @click="openEntry(verb.id)">
+                {{ hasTag(verbEntry) ? 'TOPIK · ' : '' }}十二格速查 <PhArrowRight /></button
+              ><button @click="start(slots.map((_, i) => question(verbEntry!, i)))">十二格默写</button>
+            </div>
+            <div v-for="f in lessonGrid" :key="f.form" class="row">
               <div>
                 <small>{{ f.labelZh }}</small>
                 <div class="shape">
@@ -1040,8 +1156,8 @@ function showVerbCard() {
           </div>
           <p v-if="!wrong.length">暂无错题。选「再练一次」或答错的题会出现在这里。</p>
           <button class="row wide" v-for="id in wrong" :key="id" @click="start([id])">
-            {{ tasks.get(id)?.prompt || state.results[id].label || '专项训练' }}
-            <small>{{ tasks.get(id)?.type }}</small><PhCaretRight />
+            {{ studyTasks.get(id)?.prompt || state.results[id].label || '专项训练' }}
+            <small>{{ studyTasks.get(id)?.type }}</small><PhCaretRight />
           </button>
         </template>
         <template v-if="mode === '学习设置'">

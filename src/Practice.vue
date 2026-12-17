@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, nextTick, watch } from 'vue'
-import { check, optionsFor, tasks } from './course'
+import { check, optionsFor } from './course'
+import { studyTasks as tasks } from './formLibrary'
 import InkPad from './InkPad.vue'
 const useInk = ref(false)
 import { mark } from './store'
@@ -52,7 +53,13 @@ function advance() {
       </button>
     </h2>
     <form
-      v-if="task.id.startsWith('num:write:') || task.id.startsWith('write:') || task.id.startsWith('listen:')"
+      v-if="
+        task.id.startsWith('grid:') ||
+        task.id.startsWith('line:') ||
+        task.id.startsWith('num:write:') ||
+        task.id.startsWith('write:') ||
+        task.id.startsWith('listen:')
+      "
       @submit.prevent="answered ? advance() : submit(input)"
     >
       <input
@@ -68,7 +75,13 @@ function advance() {
       <button v-if="!answered" class="primary" :disabled="!input.trim()">提交</button>
     </form>
     <template
-      v-if="task.id.startsWith('num:write:') || task.id.startsWith('write:') || task.id.startsWith('listen:')"
+      v-if="
+        task.id.startsWith('grid:') ||
+        task.id.startsWith('line:') ||
+        task.id.startsWith('num:write:') ||
+        task.id.startsWith('write:') ||
+        task.id.startsWith('listen:')
+      "
     >
       <button v-if="!answered" class="ink-toggle" :aria-expanded="useInk" @click="useInk = !useInk">
         {{ useInk ? '收起手写板' : '韩语手写' }}

@@ -1559,6 +1559,65 @@ dialog.large .review-line {
   font-weight: 700;
 }
 
-.credits{text-align:center;color:#677b76;font-size:13px;line-height:1.8;padding:12px 0 30px}
-.credits a{color:var(--teal);text-underline-offset:3px}
-@media(max-width:440px){.bar .brand{font-size:16px;gap:6px;letter-spacing:0}.bar .brand span{width:29px;height:29px}}
+.credits {
+  text-align: center;
+  color: #677b76;
+  font-size: 13px;
+  line-height: 1.8;
+  padding: 12px 0 30px;
+}
+.credits a {
+  color: var(--teal);
+  text-underline-offset: 3px;
+}
+@media (max-width: 440px) {
+  .bar .brand {
+    font-size: 16px;
+    gap: 6px;
+    letter-spacing: 0;
+  }
+  .bar .brand span {
+    width: 29px;
+    height: 29px;
+  }
+}
+
+.atlas-tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 0 0 20px;
+}
+.atlas-tabs button {
+  padding: 10px 14px;
+  border-radius: 12px;
+  color: var(--teal);
+  background: white;
+  border: 1px solid var(--line);
+}
+.atlas-tabs button[aria-pressed='true'] {
+  background: var(--teal);
+  color: white;
+}
+.drill-switch + .atlas {
+  margin-top: 24px;
+}
+.lesson .links {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin: 10px 0;
+}
+@media (max-width: 600px) {
+  .atlas-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .atlas-tabs button {
+    font-size: 13px;
+    padding: 9px 2px;
+  }
+  .drill-switch {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

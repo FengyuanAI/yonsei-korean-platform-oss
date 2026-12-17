@@ -93,7 +93,7 @@ try {
   await button('查看活用')
   assert((await txt('.lesson')).includes('먹었어요'))
   assert((await txt('.lesson')).includes('멍는'))
-  await at('.row').filter({ hasText: '먹는' }).locator('.pron').click()
+  await at('.row').filter({ has: p.getByText('먹는', { exact: true }) }).locator('.pron').click()
   await button('查看规则')
   assert((await txt('.lesson')).includes('鼻音化'))
   await button('音变练习')
